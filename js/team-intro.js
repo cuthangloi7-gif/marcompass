@@ -4,7 +4,6 @@
  * Nền là video AI; 3 thẻ chữ tiếng Việt được ghi đè đồng bộ theo thời gian phát video.
  */
 const VIDEO_SRC = "assets/media/team-intro.mp4";
-const SEEN_KEY = "marcompass_intro_seen_v1";
 const MEMBERS = ["Cù Thắng Lợi", "Nguyễn Nam Khánh", "Nguyễn Quang Minh"];
 // Ngưỡng thời gian (giây) chuyển cảnh khi có video
 const MARKS = [3.2, 6.8];
@@ -182,12 +181,7 @@ function close() {
 }
 
 function maybeAutoOpen() {
-  try {
-    if (sessionStorage.getItem(SEEN_KEY)) return;
-    sessionStorage.setItem(SEEN_KEY, "1");
-  } catch {
-    /* sessionStorage bị chặn vẫn mở bình thường */
-  }
+  // Mở video mỗi lần vào trang chủ (theo yêu cầu: bấm link web là hiện ra luôn).
   open();
 }
 
