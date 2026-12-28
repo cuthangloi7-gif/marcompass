@@ -5263,8 +5263,8 @@ h1, h2, h3 { color: var(--ry-navy); }
 }
 
 .mc-nav-link:hover {
-  border-color: rgba(212, 175, 55, 0.7);
-  background: rgba(212, 175, 55, 0.1);
+  border-color: rgba(212, 175, 55, 0.95);
+  background: rgba(212, 175, 55, 0.25);
   color: var(--ry-gold-hi);
 }
 
@@ -6248,6 +6248,8 @@ h1, h2, h3 { color: var(--ry-navy); }
   padding: 0.3rem 0.55rem;
   font-size: 0.78rem;
   line-height: 1.35;
+  border-color: rgba(212, 175, 55, 0.55);
+  background: rgba(255, 253, 240, 0.08);
 }
 
 .mc-nav-actions {
