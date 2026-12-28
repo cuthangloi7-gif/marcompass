@@ -80,7 +80,8 @@ export function errorState(message, onRetryId = "") {
 const ADMIN_NAV = [
   { id: "admin-dashboard", label: "Giám sát hệ thống", href: pageUrl("admin-dashboard.html") },
   { id: "admin-user", label: "Quản lý người dùng", href: pageUrl("admin-user.html") },
-  { id: "admin-config", label: "Kho tình huống & cấu hình", href: pageUrl("admin-config.html") }
+  { id: "admin-config", label: "Kho tình huống & cấu hình", href: pageUrl("admin-config.html") },
+  { id: "admin-feedback", label: "Hộp thư góp ý", href: pageUrl("admin-feedback.html") }
 ];
 
 export function adminSubnav(activeId) {

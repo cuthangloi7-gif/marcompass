@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="css/team-intro.css">
+  <link rel="stylesheet" href="css/feedback.css">
 </head>
 <body>
   <noscript>
@@ -216,11 +217,65 @@
         </div>
       </div>
     </section>
+
+    <section class="mc-section" id="ho-tro-gop-y">
+      <div class="container">
+        <div class="mc-section-head is-center">
+          <span class="mc-eyebrow">Hỗ trợ &amp; Góp ý</span>
+          <h2 class="mc-section-title">Gửi ý kiến đến quản trị viên Nhóm 13</h2>
+          <p class="mc-section-desc">
+            Gặp vướng mắc hay có gợi ý giúp MarCompass tốt hơn? Điền biểu mẫu bên dưới, góp ý của bạn
+            sẽ được ghi nhận và chuyển tới quản trị viên để xử lý.
+          </p>
+        </div>
+        <div class="mc-support-grid">
+          <form class="mc-support-form" id="mcFeedbackForm" novalidate>
+            <div class="mc-support-row">
+              <div class="mc-sfield">
+                <label for="fbName">Họ và tên</label>
+                <input id="fbName" name="name" type="text" autocomplete="name" placeholder="Nguyễn Văn A">
+                <p class="mc-serr" data-err="name" role="alert" hidden></p>
+              </div>
+              <div class="mc-sfield">
+                <label for="fbEmail">Thư điện tử</label>
+                <input id="fbEmail" name="email" type="email" autocomplete="email" placeholder="ban@email.com">
+                <p class="mc-serr" data-err="email" role="alert" hidden></p>
+              </div>
+            </div>
+            <div class="mc-sfield">
+              <label for="fbTopic">Loại góp ý</label>
+              <select id="fbTopic" name="topic">
+                <option value="suggestion">Góp ý cải thiện website</option>
+                <option value="support">Yêu cầu hỗ trợ</option>
+                <option value="bug">Báo lỗi trang web</option>
+              </select>
+            </div>
+            <div class="mc-sfield">
+              <label for="fbMessage">Nội dung</label>
+              <textarea id="fbMessage" name="message" rows="4" placeholder="Mô tả góp ý hoặc vấn đề bạn gặp phải..."></textarea>
+              <p class="mc-serr" data-err="message" role="alert" hidden></p>
+            </div>
+            <div class="mc-support-actions">
+              <button type="submit" class="mc-btn mc-btn-primary">Gửi cho quản trị viên</button>
+              <a class="mc-support-mail" id="fbMail" href="#">Hoặc gửi email trực tiếp ✉️</a>
+            </div>
+            <div class="mc-support-done" id="mcFeedbackDone" role="status" hidden>
+              <span aria-hidden="true">✅</span>
+              <div>
+                <strong>Cảm ơn bạn!</strong> Góp ý đã được ghi nhận và chuyển tới quản trị viên Nhóm 13.
+                Bạn có thể <a href="#" id="fbMailAgain">gửi thêm qua email</a> để chúng tôi phản hồi nhanh hơn.
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
   <div id="mc-footer"></div>
 
   <script type="module" src="js/modules/home.js"></script>
   <script type="module" src="js/team-intro.js"></script>
+  <script type="module" src="js/feedback.js"></script>
 </body>
 </html>

@@ -1,0 +1,154 @@
+/* Khu Hỗ trợ & Góp ý (SV3) — biểu mẫu trang chủ + hộp thư quản trị. Tự chứa. */
+
+/* ---- Biểu mẫu trang chủ ---- */
+.mc-support-grid {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.mc-support-form {
+  background: var(--mc-surface, #fff);
+  border: 1px solid var(--mc-line, #e7e2d3);
+  border-radius: 18px;
+  padding: clamp(1.1rem, 3vw, 1.8rem);
+  box-shadow: 0 18px 40px -28px rgba(30, 27, 75, 0.5);
+}
+.mc-support-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.mc-sfield {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+.mc-sfield label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--mc-ink, #1f2430);
+}
+.mc-sfield input,
+.mc-sfield select,
+.mc-sfield textarea {
+  font: inherit;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--mc-line, #d9d3c4);
+  background: var(--mc-bg, #fbfaf6);
+  color: var(--mc-ink, #1f2430);
+}
+.mc-sfield textarea {
+  resize: vertical;
+  min-height: 108px;
+}
+.mc-sfield input:focus,
+.mc-sfield select:focus,
+.mc-sfield textarea:focus {
+  outline: 2px solid rgba(79, 70, 229, 0.35);
+  border-color: #4f46e5;
+}
+.mc-sfield.is-invalid input,
+.mc-sfield.is-invalid textarea {
+  border-color: #e11d48;
+  background: #fff1f3;
+}
+.mc-serr {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #be123c;
+  min-height: 1em;
+}
+.mc-support-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.mc-support-mail {
+  font-size: 0.88rem;
+  color: #4f46e5;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.mc-support-done {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  margin-top: 1.1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+}
+.mc-support-done a {
+  color: #047857;
+  font-weight: 600;
+}
+:root[data-mc-theme="dark"] .mc-support-form { background: #0f172a; border-color: #1f2a44; }
+:root[data-mc-theme="dark"] .mc-sfield label { color: #e2e8f0; }
+:root[data-mc-theme="dark"] .mc-sfield input,
+:root[data-mc-theme="dark"] .mc-sfield select,
+:root[data-mc-theme="dark"] .mc-sfield textarea { background: #0b1220; border-color: #24314f; color: #e2e8f0; }
+:root[data-mc-theme="dark"] .mc-support-done { background: #06281f; border-color: #14532d; color: #a7f3d0; }
+
+/* ---- Hộp thư quản trị ---- */
+.mc-fb-list {
+  display: grid;
+  gap: 1rem;
+}
+.mc-fb-card {
+  background: var(--mc-surface, #fff);
+  border: 1px solid var(--mc-line, #e7e2d3);
+  border-left: 4px solid #4f46e5;
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+}
+.mc-fb-card[data-status="done"] {
+  border-left-color: #16a34a;
+  opacity: 0.82;
+}
+.mc-fb-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+.mc-fb-name {
+  font-weight: 700;
+  color: var(--mc-ink, #1f2430);
+}
+.mc-fb-email {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+.mc-fb-topic {
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #4338ca;
+}
+.mc-fb-topic.t-support { background: #fef3c7; color: #b45309; }
+.mc-fb-topic.t-bug { background: #ffe4e6; color: #be123c; }
+.mc-fb-time {
+  margin-left: auto;
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+.mc-fb-msg {
+  white-space: pre-wrap;
+  line-height: 1.5;
+  color: var(--mc-ink, #1f2430);
+  margin: 0 0 0.8rem;
+}
+.mc-fb-tools {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.mc-fb-tools .mc-btn { font-size: 0.82rem; }
