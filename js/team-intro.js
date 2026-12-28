@@ -64,6 +64,7 @@ function buildModal() {
 
 let modal = null;
 let timerId = null;
+let closeTimer = null;
 let usingFallback = false;
 
 function setScene(active) {
@@ -97,6 +98,14 @@ function stopAll() {
   }
 }
 
+function scheduleAutoClose(delay = 1400) {
+  if (closeTimer) clearTimeout(closeTimer);
+  closeTimer = setTimeout(() => {
+    closeTimer = null;
+    close();
+  }, delay);
+}
+
 function startFallbackClock() {
   usingFallback = true;
   const start = performance.now();
@@ -109,6 +118,7 @@ function startFallbackClock() {
     if (elapsed >= DURATION_FALLBACK) {
       setProgress(1);
       stopAll();
+      scheduleAutoClose();
     }
   }, 120);
 }
@@ -119,6 +129,10 @@ function open() {
   document.body.style.overflow = "hidden";
   usingFallback = false;
   if (timerId) clearInterval(timerId);
+  if (closeTimer) {
+    clearTimeout(closeTimer);
+    closeTimer = null;
+  }
 
   const video = modal.querySelector("video");
   const stage = modal.querySelector(".mc-intro-stage");
@@ -141,6 +155,12 @@ function open() {
     if (!video.duration) return;
     MARKS[0] = video.duration * 0.32;
     MARKS[1] = video.duration * 0.68;
+  });
+  video.addEventListener("ended", () => {
+    if (usingFallback) return;
+    setScene(2);
+    setProgress(1);
+    scheduleAutoClose();
   });
 
   video.currentTime = 0;
@@ -175,6 +195,10 @@ function open() {
 
 function close() {
   if (!modal) return;
+  if (closeTimer) {
+    clearTimeout(closeTimer);
+    closeTimer = null;
+  }
   modal.classList.remove("is-open");
   document.body.style.overflow = "";
   stopAll();
