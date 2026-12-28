@@ -1,0 +1,222 @@
+/* Màn hình video giới thiệu Nhóm 13 (SV3). Tự chứa, không phụ thuộc theme SV1. */
+.mc-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: radial-gradient(120% 120% at 50% 0%, #0b1226 0%, #05070f 100%);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+.mc-intro.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+.mc-intro-stage {
+  position: relative;
+  width: min(920px, 100%);
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(212, 175, 55, 0.12);
+  background: #0a0f1c;
+}
+.mc-intro-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Nền dự phòng khi chưa tải được video */
+.mc-intro-fallback {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #16203a 0%, #1b1730 55%, #2a1524 100%);
+  background-size: 220% 220%;
+  animation: mc-intro-drift 12s ease-in-out infinite;
+}
+.mc-intro-stage.has-video .mc-intro-fallback { display: none; }
+@keyframes mc-intro-drift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.mc-intro-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(4, 7, 15, 0.35) 0%, rgba(4, 7, 15, 0.55) 60%, rgba(4, 7, 15, 0.78) 100%);
+}
+
+.mc-intro-scenes {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: #f8fafc;
+  padding: clamp(1rem, 5vw, 2.5rem);
+}
+.mc-intro-scene {
+  grid-area: 1 / 1;
+  align-self: center;
+  justify-self: center;
+  width: 100%;
+  max-width: 720px;
+  opacity: 0;
+  transform: translateY(14px) scale(0.98);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  pointer-events: none;
+}
+.mc-intro-scene.is-active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+.mc-intro-eyebrow {
+  display: inline-block;
+  font-size: clamp(0.72rem, 2vw, 0.9rem);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #f6dd91;
+  margin-bottom: 0.9rem;
+  font-weight: 600;
+}
+.mc-intro-title {
+  color: #ffffff;
+  font-size: clamp(1.5rem, 5.4vw, 2.9rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 0.4rem;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.55);
+}
+.mc-intro-brand {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  font-weight: 700;
+  color: #cdd6f4;
+  letter-spacing: 0.02em;
+}
+.mc-intro-brand span { color: #f6dd91; }
+
+.mc-intro-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1.2rem;
+}
+.mc-intro-member {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 1rem 0.55rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(212, 175, 55, 0.14);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  font-weight: 600;
+  font-size: clamp(0.85rem, 2.3vw, 1.05rem);
+  color: #fff7e6;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.mc-intro-scene.is-active .mc-intro-member { opacity: 1; transform: translateY(0); }
+.mc-intro-scene.is-active .mc-intro-member:nth-child(1) { transition-delay: 0.25s; }
+.mc-intro-scene.is-active .mc-intro-member:nth-child(2) { transition-delay: 0.75s; }
+.mc-intro-scene.is-active .mc-intro-member:nth-child(3) { transition-delay: 1.25s; }
+.mc-intro-member-avatar {
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d4af37 0%, #a9761f 100%);
+  color: #241a05;
+  font-weight: 800;
+  font-size: 0.78rem;
+}
+.mc-intro-feedback {
+  font-size: clamp(1.05rem, 3.4vw, 1.6rem);
+  font-weight: 700;
+  line-height: 1.4;
+  max-width: 640px;
+  margin: 0 auto;
+  color: #fdeecb;
+}
+.mc-intro-thanks {
+  margin-top: 0.9rem;
+  font-size: clamp(0.85rem, 2.3vw, 1rem);
+  color: #b9c3d6;
+}
+
+/* Điều khiển: tiến độ + đóng */
+.mc-intro-top {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  left: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  z-index: 2;
+}
+.mc-intro-badge {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #f6dd91;
+  background: rgba(5, 7, 15, 0.5);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+}
+.mc-intro-close {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(5, 7, 15, 0.5);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.32rem 0.8rem;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+.mc-intro-close:hover { background: rgba(212, 175, 55, 0.28); border-color: rgba(212, 175, 55, 0.8); }
+
+.mc-intro-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  z-index: 2;
+}
+.mc-intro-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #f6dd91, #d4af37);
+  transition: width 0.2s linear;
+}
+
+.mc-intro-launcher {
+  text-align: center;
+  padding: 0.5rem 1rem 2.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mc-intro-fallback { animation: none; }
+  .mc-intro-scene,
+  .mc-intro-member { transition-duration: 0.01ms; }
+}
