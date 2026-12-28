@@ -5159,6 +5159,7 @@ h1, h2, h3,
 
 /* ---------- 1) Vien trang ma vang (lop khung hinh) ---------- */
 body::before {
+  display: none;
   content: "";
   position: fixed;
   inset: 6px;
@@ -5178,6 +5179,7 @@ body::before {
 
 /* Coc trang tri 4 goc via box-shadow gold diem */
 body::after {
+  display: none;
   content: "";
   position: fixed;
   inset: 6px;
