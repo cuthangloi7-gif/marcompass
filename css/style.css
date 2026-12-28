@@ -6230,8 +6230,8 @@ h1, h2, h3 { color: var(--ry-navy); }
 .mc-navbar-inner {
   gap: 0.75rem;
   min-height: 0;
-  padding-top: 26px;
-  padding-bottom: 4px;
+  padding-top: 18px;
+  padding-bottom: 18px;
 }
 
 .mc-nav-menu {
