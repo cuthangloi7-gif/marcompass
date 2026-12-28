@@ -324,7 +324,7 @@ function integrityChecks() {
   return [
     {
       label: "Người dùng thiếu trường trạng thái",
-      detail: "Seed gốc không có `status`; hệ thống mặc định là đang hoạt động.",
+      detail: "Dữ liệu mẫu gốc không có trường trạng thái; hệ thống mặc định là đang hoạt động.",
       count: db.users.filter((u) => !u.status).length,
       tone: "info",
       fixable: true,
@@ -372,8 +372,8 @@ function integrityChecks() {
       fixable: false
     },
     {
-      label: "Email trùng lặp",
-      detail: "Hai tài khoản dùng chung một địa chỉ email sẽ gây xung đột đăng nhập.",
+      label: "Thư điện tử trùng lặp",
+      detail: "Hai tài khoản dùng chung một địa chỉ thư điện tử sẽ gây xung đột đăng nhập.",
       count: (() => {
         const seen = new Set();
         return db.users.filter((u) => {

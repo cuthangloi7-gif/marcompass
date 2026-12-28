@@ -4,7 +4,7 @@
  * nên có tác dụng trên mọi trang đã nạp js/main.js.
  */
 import { list } from "./api.js";
-import { escapeHtml, pageUrl, initials } from "./main.js";
+import { escapeHtml, pageUrl, initials, roleLabel } from "./main.js";
 
 const PREFS_KEY = "marcompass_prefs_v1";
 const READ_KEY = "marcompass_read_notif_v1";
@@ -258,7 +258,7 @@ export async function buildNotifications(user) {
     }
     const drafts = campaigns.filter((c) => c.status === "draft");
     if (drafts.length) {
-      push("campaign-draft", "🗂️", `${drafts.length} chiến dịch chưa hoàn thiện 4P`, "Học liệu cần đủ 4 nhánh trước khi đưa vào gallery.", "info", pageUrl("teacher-campaign-manage.html"), drafts[0].updatedAt);
+      push("campaign-draft", "🗂️", `${drafts.length} chiến dịch chưa hoàn thiện 4P`, "Học liệu cần đủ 4 nhánh trước khi đưa vào thư viện.", "info", pageUrl("teacher-campaign-manage.html"), drafts[0].updatedAt);
     }
     (courses || []).forEach((c) =>
       push(`course-${c.id}`, "🏫", `Lớp ${c.name || c.title || c.id}`, "Nhắc sinh viên nộp bài trước hạn.", "neutral", pageUrl("teacher-dashboard.html"), c.createdAt)
@@ -283,7 +283,7 @@ export async function buildNotifications(user) {
 
   const digestAt = new Date().toISOString();
   if (getPrefs().digest) {
-    push(`digest-${user.id}`, "🧾", "Bản tin học tập của bạn", `Bạn đang đăng nhập với vai trò ${user.role}. Tài khoản: ${user.email}.`, "neutral", pageUrl("profile.html"), digestAt);
+    push(`digest-${user.id}`, "🧾", "Bản tin học tập của bạn", `Bạn đang đăng nhập với vai trò ${roleLabel(user.role)}. Tài khoản: ${user.email}.`, "neutral", pageUrl("profile.html"), digestAt);
   }
 
   return items.sort((a, b) => String(b.at || "").localeCompare(String(a.at || "")));

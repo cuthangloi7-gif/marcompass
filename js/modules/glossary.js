@@ -22,7 +22,6 @@ function matches(item) {
   if (!q) return true;
   return (
     foldVi(item.term).includes(q) ||
-    foldVi(item.en).includes(q) ||
     foldVi(item.def).includes(q)
   );
 }
@@ -44,7 +43,7 @@ function render() {
           (t) => `<article class="mc-gloss-card">
             <div class="mc-gloss-head">
               <h3 class="mc-gloss-term">${escapeHtml(t.term)}</h3>
-              <span class="mc-gloss-en">${escapeHtml(t.en)}</span>
+              
             </div>
             <span class="mc-gloss-group">${escapeHtml(t.group)}</span>
             <p class="mc-gloss-def">${escapeHtml(t.def)}</p>

@@ -86,7 +86,7 @@ function validate() {
     setFieldError(emailInput, emailError, "Vui lòng nhập email.");
     ok = false;
   } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    setFieldError(emailInput, emailError, "Email không đúng định dạng (vd: khanh.nam@e.tlu.edu.vn).");
+    setFieldError(emailInput, emailError, "Thư điện tử không đúng định dạng (vd: khanh.nam@e.tlu.edu.vn).");
     ok = false;
   }
 
@@ -218,7 +218,7 @@ async function loadDemoAccounts() {
     const picks = [...byRole("student").slice(0, 2), ...byRole("teacher").slice(0, 1), ...adminPicks];
     renderDemoAccounts(picks);
   } catch (err) {
-    demoAccounts.innerHTML = `<div class="mc-notice mc-notice-danger"><span class="mc-notice-icon" aria-hidden="true">⚠️</span><div class="mc-notice-body"><p>Không tải được tài khoản mẫu. Bạn vẫn có thể đăng nhập bằng email và mật khẩu 123456.</p></div></div>`;
+    demoAccounts.innerHTML = `<div class="mc-notice mc-notice-danger"><span class="mc-notice-icon" aria-hidden="true">⚠️</span><div class="mc-notice-body"><p>Không tải được tài khoản mẫu. Bạn vẫn có thể đăng nhập bằng thư điện tử và mật khẩu 123456.</p></div></div>`;
     console.error(err);
   }
 }
@@ -229,6 +229,6 @@ if (!SHOW_ADMIN_DEMO) {
   const demoNote = document.querySelector(".mc-demo-note");
   if (demoNote) {
     demoNote.innerHTML =
-      "Giảng viên cũng dùng mật khẩu mẫu <b>123456</b> với email trường (vd: dung.pham@e.tlu.edu.vn).";
+      "Giảng viên cũng dùng mật khẩu mẫu <b>123456</b> với thư điện tử trường (vd: dung.pham@e.tlu.edu.vn).";
   }
 }

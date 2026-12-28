@@ -46,7 +46,7 @@ steps[0].addEventListener("submit", (event) => {
   if (!target) {
     stateHost.innerHTML = stateBlock({
       icon: "🔎",
-      title: "Không tìm thấy email này",
+      title: "Không tìm thấy thư điện tử này",
       desc: "Kiểm tra lại địa chỉ hoặc tạo tài khoản mới. Tài khoản mẫu: khanh.nam@e.tlu.edu.vn",
       actions: `<a class="mc-btn mc-btn-outline mc-btn-sm" href="${pageUrl("register.html")}">Tạo tài khoản</a>`,
       tone: "danger"

@@ -49,7 +49,7 @@ function cardMarkup(c) {
     return `<li class="mc-p-item mc-p-${key}">
       <span class="mc-p-badge" aria-hidden="true">${guide.icon}</span>
       <div>
-        <div class="mc-p-label">${guide.name} <span>${guide.en}</span></div>
+        <div class="mc-p-label">${guide.name}</div>
         <p class="mc-p-text${text ? "" : " is-empty"}">${text ? escapeHtml(text) : "Chưa cập nhật nội dung cho nhánh này."}</p>
       </div>
     </li>`;

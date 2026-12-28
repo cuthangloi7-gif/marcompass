@@ -40,7 +40,7 @@ function rules() {
       email: true,
       check: (value) =>
         existing.some((u) => String(u.email).toLowerCase() === value.toLowerCase())
-          ? "Email này đã tồn tại trong hệ thống."
+          ? "Thư điện tử này đã tồn tại trong hệ thống."
           : ""
     },
     regPassword: { required: true, minLength: 6 },
@@ -93,7 +93,7 @@ form.addEventListener("submit", async (event) => {
     stateHost.innerHTML = stateBlock({
       icon: "🎉",
       title: `Đã tạo tài khoản ${created.name}`,
-      desc: "Tài khoản đã nằm trong kho users. Đăng nhập để bắt đầu với Xưởng 4P.",
+      desc: "Tài khoản đã nằm trong kho người dùng. Đăng nhập để bắt đầu với Xưởng 4P.",
       actions: `<a class="mc-btn mc-btn-primary mc-btn-sm" href="${pageUrl("login.html")}">Đến trang đăng nhập</a>`,
       tone: "success"
     });

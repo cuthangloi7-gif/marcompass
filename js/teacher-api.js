@@ -32,10 +32,10 @@
   ];
   const P_KEYS = ["product", "price", "place", "promotion"];
   const P_LABELS = {
-    product: "Sản phẩm (Product)",
-    price: "Giá (Price)",
-    place: "Phân phối (Place)",
-    promotion: "Truyền thông (Promotion)"
+    product: "Sản phẩm",
+    price: "Giá",
+    place: "Phân phối",
+    promotion: "Truyền thông"
   };
 
   function clone(obj) {

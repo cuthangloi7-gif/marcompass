@@ -221,7 +221,7 @@ export function confirmDialog(opts) {
 
 const RULE_MESSAGES = {
   required: "Trường này bắt buộc nhập.",
-  email: "Email không hợp lệ (ví dụ: ten@e.tlu.edu.vn).",
+  email: "Thư điện tử không hợp lệ (ví dụ: ten@e.tlu.edu.vn).",
   minLength: (n) => `Cần tối thiểu ${n} ký tự.`,
   pattern: "Giá trị không đúng định dạng.",
   custom: "Giá trị không hợp lệ."

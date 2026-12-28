@@ -289,7 +289,7 @@ async function handleSaveGrade(e) {
     return;
   }
   if (!form.feedback.value.trim()) {
-    UI.setFieldError(form, "feedback", "Vui lòng nhập nhận xét cho sinh viên.");
+    UI.setFieldError(form, "phản hồi", "Vui lòng nhập nhận xét cho sinh viên.");
     return;
   }
 

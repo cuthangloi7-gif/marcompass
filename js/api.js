@@ -2,7 +2,7 @@ import { SEED } from "../assets/data/seed.js";
 
 const DB_KEY = "marcompass_db_v1";
 const SESSION_KEY = "marcompass_session_v1";
-const DB_VERSION = 3;
+const DB_VERSION = 4;
 const COLLECTIONS = [
   "users",
   "courses",
@@ -159,7 +159,7 @@ export async function login(email, password) {
   const db = loadDb();
   const user = db.users.find((item) => String(item.email).toLowerCase() === cleanEmail);
   if (!user || user.password !== password) {
-    throw new Error("Email hoặc mật khẩu không đúng. Hãy thử lại hoặc dùng tài khoản mẫu.");
+    throw new Error("Thư điện tử hoặc mật khẩu không đúng. Hãy thử lại hoặc dùng tài khoản mẫu.");
   }
   writeSession({ userId: user.id, loggedInAt: new Date().toISOString() });
   return structuredClone(user);

@@ -40,17 +40,17 @@ const TOOLS = [
 ];
 
 const BUDGET_CHANNELS = [
-  { key: "ads", label: "Quảng cáo trả phí (FB/TikTok/Google)", emoji: "📣" },
-  { key: "kol", label: "KOL / KOC / đại sứ", emoji: "🌟" },
+  { key: "ads", label: "Quảng cáo trả phí (Facebook, TikTok, Google)", emoji: "📣" },
+  { key: "kol", label: "Người có sức ảnh hưởng / đại sứ sinh viên", emoji: "🌟" },
   { key: "content", label: "Sản xuất nội dung", emoji: "🎬" },
-  { key: "event", label: "Sự kiện / activation", emoji: "🎪" },
-  { key: "reserve", label: "Dự phòng & test", emoji: "🧪" }
+  { key: "event", label: "Sự kiện kích hoạt trải nghiệm", emoji: "🎪" },
+  { key: "reserve", label: "Dự phòng & thử nghiệm", emoji: "🧪" }
 ];
 
 const CHECKLIST = [
   { group: "Trước khi chạy", items: [
     ["goal", "Xác định mục tiêu SMART (do được, đo được)"],
-    ["seg", "Chọn phân khúc mục tiêu + viết insight"],
+    ["seg", "Chọn phân khúc mục tiêu + viết phần thấu hiểu khách hàng"],
     ["pos", "Statement định vị và thông điệp chủ đạo"],
     ["mix", "Khóa phối thức 4P (sản phẩm–giá–kênh–message)"],
     ["kpi", "Bộ KPI + cách đo từng tuần"],
@@ -59,14 +59,14 @@ const CHECKLIST = [
   { group: "Trong khi chạy", items: [
     ["creative", "A/B ít nhất 2 tiêu đề / 2 creative"],
     ["track", "Gắn pixel/UTM đầy đủ cho mọi link"],
-    ["care", "Trực comment + kịch bản trả lời khủng hoảng"],
+    ["care", "Trực bình luận + kịch bản trả lời khủng hoảng"],
     ["tune", "Điều chỉnh ngân sách theo dữ liệu 48h/lần"],
     ["fund", "Theo dõi CAC/ROAS thực tế so với kế hoạch"]
   ]},
   { group: "Sau chiến dịch", items: [
     ["report", "Báo cáo tổng kết: số liệu – học được gì"],
-    ["keep", "Quyết định retention: giữ liên lạc khách mới thế nào"],
-    ["next", "Đề xuất vòng tiếp theo (scale / pivot / stop)"]
+    ["keep", "Quyết định giữ chân khách hàng: giữ liên lạc khách mới thế nào"],
+    ["next", "Đề xuất vòng tiếp theo: mở rộng – đổi hướng – dừng"]
   ]}
 ];
 
@@ -102,7 +102,7 @@ const CANVAS_FIELDS = [
 
 function renderCanvas(body) {
   body.innerHTML = `<div class="mc-tpl-card mc-card">
-    <h2 class="mc-quiz-title">🧭 Khung kế hoạch 4P (Canvas)</h2>
+    <h2 class="mc-quiz-title">🧭 Khung kế hoạch 4P</h2>
     <p class="mc-quiz-sub">Ô điền lập kế hoạch phối thức 4P cho một chiến dịch bất kỳ. Nội dung tự lưu vào trình duyệt của bạn.</p>
     ${CANVAS_FIELDS.map(
       ([key, label, ph]) => `<label class="mc-tpl-label" for="cv-${key}">${escapeHtml(label)}

@@ -148,7 +148,7 @@ async function loadAnalysis() {
           <thead>
             <tr>
               <th>Sinh viên</th>
-              <th>Email</th>
+              <th>Thư điện tử</th>
               <th>Số bài đã chấm</th>
               <th>Điểm TB</th>
               <th>Đánh giá</th>

@@ -64,7 +64,7 @@ function renderSetup() {
 
   host.innerHTML = `<div class="mc-quiz-setup mc-card">
     <h2 class="mc-quiz-title">🎯 Chọn chủ đề luyện trắc nghiệm</h2>
-    <p class="mc-quiz-sub">Ngân hàng <strong>${QUIZ_BANK.length} câu hỏi</strong> về Tiếp thị 4P, STP và hành trình khách hàng. Trả lời xong có giải thích ngay từng câu.</p>
+    <p class="mc-quiz-sub">Ngân hàng <strong>${QUIZ_BANK.length} câu hỏi</strong> về phối thức 4P, phân khúc – định vị và hành trình khách hàng. Trả lời xong có giải thích ngay từng câu.</p>
     <div class="mc-quiz-chiprow">${chips}</div>
     <h3 class="mc-quiz-h3">Số câu mỗi lượt</h3>
     <div class="mc-quiz-chiprow">${sizes}</div>

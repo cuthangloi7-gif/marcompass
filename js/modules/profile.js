@@ -26,7 +26,7 @@ function renderCard(profile) {
   const rows = [
     ["Vai trò", tag(roleLabel(profile.role), profile.role === "admin" ? "primary" : profile.role === "teacher" ? "info" : "success")],
     ["Trạng thái", tag(status === "locked" ? "Bị khoá" : "Đang hoạt động", status === "locked" ? "danger" : "success")],
-    ["Email", escapeHtml(profile.email)],
+    ["Thư điện tử", escapeHtml(profile.email)],
     profile.studentCode ? ["MSSV", escapeHtml(profile.studentCode)] : null,
     profile.className ? ["Lớp", escapeHtml(profile.className)] : null,
     profile.title ? ["Chức danh", escapeHtml(profile.title)] : null,
@@ -45,7 +45,7 @@ function renderCard(profile) {
     <dl class="mc-dl">${rows
       .map(([label, value]) => `<div class="mc-dl-row"><dt>${label}</dt><dd>${value}</dd></div>`)
       .join("")}</dl>
-    <p class="mc-mini-note">Hồ sơ đọc từ kho <code>users</code> qua API giả lập, sửa xong là các bảng khác đổi theo.</p>`;
+    <p class="mc-mini-note">Hồ sơ đọc từ kho <code>người dùng</code> qua API giả lập, sửa xong là các bảng khác đổi theo.</p>`;
 }
 
 function fillForm(profile) {

@@ -270,7 +270,7 @@ async function handleSubmit(event) {
         const taken = state.users.find(
           (u) => u.email.toLowerCase() === value.toLowerCase() && u.id !== state.editingId
         );
-        return taken ? `Email đã được dùng bởi ${taken.name}.` : "";
+        return taken ? `Thư điện tử đã được dùng bởi ${taken.name}.` : "";
       }
     },
     userPassword: { required: true, minLength: 6 },

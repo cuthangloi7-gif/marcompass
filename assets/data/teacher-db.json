@@ -31,7 +31,7 @@
       "id": 2,
       "courseId": 1,
       "chapter": "Chương 2",
-      "title": "Phân khúc thị trường, Mục tiêu & Định vị (STP)",
+      "title": "Phân khúc thị trường, Mục tiêu & Định vị",
       "summary": "Cách chia nhóm khách hàng theo nhân khẩu học, tâm lý, hành vi và chọn phân khúc trọng tâm.",
       "example": "Highlands Coffee nhắm đến sinh viên và dân văn phòng thành thị muốn không gian làm việc thoải mái.",
       "durationMinutes": 60,
@@ -42,7 +42,7 @@
       "id": 3,
       "courseId": 1,
       "chapter": "Chương 3",
-      "title": "Chiến lược Sản phẩm & Giá (Product & Price)",
+      "title": "Chiến lược Sản phẩm & Giá",
       "summary": "Thiết kế thuộc tính, bao bì, vòng đời sản phẩm và các phương pháp định giá cạnh tranh.",
       "example": "Xiaomi áp dụng định giá thâm nhập thị trường với cấu hình cao, giá dễ tiếp cận cho người trẻ.",
       "durationMinutes": 60,
@@ -53,9 +53,9 @@
       "id": 4,
       "courseId": 1,
       "chapter": "Chương 4",
-      "title": "Kênh phân phối & Truyền thông (Place & Promotion)",
-      "summary": "Kết hợp kênh bán trực tuyến - ngoại tuyến và phối hợp quảng cáo, PR, khuyến mãi, KOL.",
-      "example": "Coolmate bán trực tiếp qua website/sàn TMĐT (D2C) kết hợp video ngắn trên TikTok.",
+      "title": "Kênh phân phối & Truyền thông",
+      "summary": "Kết hợp kênh bán trực tuyến - ngoại tuyến và phối hợp quảng cáo, quan hệ công chúng, khuyến mãi, người có sức ảnh hưởng.",
+      "example": "Coolmate bán trực tiếp qua trang web/sàn TMĐT kết hợp video ngắn trên TikTok.",
       "durationMinutes": 55,
       "status": "published",
       "updatedAt": "2026-09-20"
@@ -64,9 +64,9 @@
       "id": 5,
       "courseId": 1,
       "chapter": "Chương 5",
-      "title": "Hành trình khách hàng (Customer Journey)",
+      "title": "Hành trình khách hàng",
       "summary": "Theo dõi 5 giai đoạn Nhận biết → Cân nhắc → Mua → Sử dụng → Trung thành và tối ưu điểm chạm.",
-      "example": "Shopee tối ưu từ quảng cáo flash sale đến trải nghiệm freeship và nhắc mua lại qua ứng dụng.",
+      "example": "Shopee tối ưu từ quảng cáo giờ giảm giá chớp nhoáng đến trải nghiệm giao hàng miễn phí và nhắc mua lại qua ứng dụng.",
       "durationMinutes": 50,
       "status": "draft",
       "updatedAt": "2026-09-25"
@@ -82,7 +82,7 @@
       "status": "running",
       "isCaseStudy": true,
       "objective": "Tăng nhận diện thương hiệu trong khuôn viên các trường đại học Hà Nội.",
-      "summary": "Combo cà phê pha phin đóng gói gọn nhẹ, giá sinh viên, bán qua quầy pop-up và Shopee.",
+      "summary": "Gói kết hợp cà phê pha phin đóng gói gọn nhẹ, giá sinh viên, bán qua quầy hàng lưu động và Shopee.",
       "createdAt": "2026-09-12"
     },
     {
@@ -94,7 +94,7 @@
       "status": "completed",
       "isCaseStudy": true,
       "objective": "Củng cố gắn kết cảm xúc gia đình và tăng doanh số mùa Tết.",
-      "summary": "Bao bì én vàng phiên bản giới hạn, TVC cảm xúc và chiến dịch bàn ăn gia đình trên mạng xã hội.",
+      "summary": "Bao bì én vàng phiên bản giới hạn, phim quảng cáo cảm xúc và chiến dịch bàn ăn gia đình trên mạng xã hội.",
       "createdAt": "2026-09-01"
     },
     {
@@ -125,12 +125,12 @@
       "id": 5,
       "name": "Chạy bộ vì môi trường",
       "brand": "Biti's Hunter",
-      "segment": "Gen Z yêu thể thao",
+      "segment": "Thế hệ Z yêu thể thao",
       "budget": 200000000,
       "status": "completed",
       "isCaseStudy": true,
       "objective": "Lan tỏa dòng giày chạy nhẹ và xây dựng cộng đồng người dùng trẻ.",
-      "summary": "Sự kiện chạy bộ kết hợp thử thách tích bước chân đổi voucher trên ứng dụng.",
+      "summary": "Sự kiện chạy bộ kết hợp thử thách tích bước chân đổi mã giảm giá trên ứng dụng.",
       "createdAt": "2026-08-29"
     },
     {
@@ -147,25 +147,25 @@
     }
   ],
   "mktMixes": [
-    { "id": 1, "campaignId": 1, "product": "Cà phê sạch rang mộc đóng túi 250g và gói pha nhanh", "price": "45.000đ - 55.000đ/túi, combo 2 túi giảm 10%", "place": "Quầy pop-up ký túc xá, Shopee, TikTok Shop", "promotion": "Minigame checkin nhận ly miễn phí, review từ sinh viên KOC" },
-    { "id": 2, "campaignId": 2, "product": "Lon & thùng Coca-Cola phiên bản Tết én vàng", "price": "Giá niêm yết 195.000đ/thùng, tặng kèm ly thủy tinh", "place": "Siêu thị, tạp hóa toàn quốc, sàn TMĐT", "promotion": "TVC truyền hình, billboard, chiến dịch mạng xã hội #VeNhaAnTet" },
-    { "id": 3, "campaignId": 3, "product": "Ba lô chống nước làm từ vải nhựa tái chế, ngăn laptop 15.6 inch", "price": "399.000đ/chiếc, mua nhóm 3 giảm 15%", "place": "Website chính hãng, Shopee Mall, cửa hàng đại lý trường học", "promotion": "Video thử nghiệm chống nước trên TikTok, booth trải nghiệm tân sinh viên" },
-    { "id": 4, "campaignId": 4, "product": "Yến mạch trái cây sấy lạnh đóng gói khẩu phần 50g", "price": "22.000đ/gói, gói tháng 20 gói giá 390.000đ", "place": "Cửa hàng tiện lợi, ứng dụng giao hàng, đặt định kỳ website", "promotion": "Phát mẫu thử sáng thứ 2, voucher 25% cho đơn đầu tiên" },
-    { "id": 5, "campaignId": 5, "product": "Giày chạy bộ đế nhẹ thoáng khí phiên bản Xanh", "price": "899.000đ - 1.199.000đ/đôi", "place": "Chuỗi cửa hàng Biti's, website, gian hàng chính hãng trực tuyến", "promotion": "Sự kiện chạy cộng đồng, KOL thể thao, thử thách Strava" },
-    { "id": 6, "campaignId": 6, "product": "Khóa học giao tiếp trực tuyến 12 buổi có trợ giảng", "price": "1.200.000đ/khóa, học thử 2 buổi miễn phí", "place": "Zoom, landing page đăng ký, fanpage Facebook", "promotion": "Quảng cáo Facebook, livestream chữa phát âm miễn phí" }
+    { "id": 1, "campaignId": 1, "product": "Cà phê sạch rang mộc đóng túi 250g và gói pha nhanh", "price": "45.000đ - 55.000đ/túi, gói kết hợp 2 túi giảm 10%", "place": "Quầy hàng lưu động ký túc xá, Shopee, TikTok Shop", "promotion": "Trò chơi tương tác điểm danh nhận ly miễn phí, đánh giá từ sinh viên gương mẫu" },
+    { "id": 2, "campaignId": 2, "product": "Lon & thùng Coca-Cola phiên bản Tết én vàng", "price": "Giá niêm yết 195.000đ/thùng, tặng kèm ly thủy tinh", "place": "Siêu thị, tạp hóa toàn quốc, sàn TMĐT", "promotion": "Phim quảng cáo truyền hình, bảng quảng cáo ngoài trời, chiến dịch mạng xã hội #VeNhaAnTet" },
+    { "id": 3, "campaignId": 3, "product": "Ba lô chống nước làm từ vải nhựa tái chế, ngăn laptop 15.6 inch", "price": "399.000đ/chiếc, mua nhóm 3 giảm 15%", "place": "Trang web chính hãng, Shopee Mall, cửa hàng đại lý trường học", "promotion": "Video thử nghiệm chống nước trên TikTok, kiosk trải nghiệm tân sinh viên" },
+    { "id": 4, "campaignId": 4, "product": "Yến mạch trái cây sấy lạnh đóng gói khẩu phần 50g", "price": "22.000đ/gói, gói tháng 20 gói giá 390.000đ", "place": "Cửa hàng tiện lợi, ứng dụng giao hàng, đặt định kỳ trang web", "promotion": "Phát mẫu thử sáng thứ 2, mã giảm giá 25% cho đơn đầu tiên" },
+    { "id": 5, "campaignId": 5, "product": "Giày chạy bộ đế nhẹ thoáng khí phiên bản Xanh", "price": "899.000đ - 1.199.000đ/đôi", "place": "Chuỗi cửa hàng Biti's, trang web, gian hàng chính hãng trực tuyến", "promotion": "Sự kiện chạy cộng đồng, người có sức ảnh hưởng thể thao, thử thách Strava" },
+    { "id": 6, "campaignId": 6, "product": "Khóa học giao tiếp trực tuyến 12 buổi có trợ giảng", "price": "1.200.000đ/khóa, học thử 2 buổi miễn phí", "place": "Zoom, trang đăng ký, trang Facebook", "promotion": "Quảng cáo Facebook, buổi phát trực tiếp chữa phát âm miễn phí" }
   ],
   "journeys": [
-    { "id": 1, "campaignId": 1, "stage": "Nhận biết", "touchpoint": "Video TikTok & poster ở căng-tin", "emotion": "Tò mò", "action": "Dừng lại xem và quét QR tìm hiểu" },
+    { "id": 1, "campaignId": 1, "stage": "Nhận biết", "touchpoint": "Video TikTok & áp phích ở căng-tin", "emotion": "Tò mò", "action": "Dừng lại xem và quét QR tìm hiểu" },
     { "id": 2, "campaignId": 1, "stage": "Cân nhắc", "touchpoint": "Trang sản phẩm Shopee & đánh giá", "emotion": "Cân nhắc", "action": "So sánh giá và đọc bình luận người mua" },
-    { "id": 3, "campaignId": 1, "stage": "Mua", "touchpoint": "Quầy pop-up & giỏ hàng trực tuyến", "emotion": "Hào hứng", "action": "Áp mã sinh viên và đặt mua gói thử" },
+    { "id": 3, "campaignId": 1, "stage": "Mua", "touchpoint": "Quầy hàng lưu động & giỏ hàng trực tuyến", "emotion": "Hào hứng", "action": "Áp mã sinh viên và đặt mua gói thử" },
     { "id": 4, "campaignId": 1, "stage": "Sử dụng", "touchpoint": "Hướng dẫn pha in trên bao bì", "emotion": "Hài lòng", "action": "Pha uống buổi sáng trước giờ lên lớp" },
     { "id": 5, "campaignId": 1, "stage": "Trung thành", "touchpoint": "Nhóm Facebook khách hàng thân thiết", "emotion": "Tin tưởng", "action": "Mua lại theo tháng và giới thiệu bạn cùng phòng" }
   ],
   "segments": [
     { "id": 1, "name": "Sinh viên", "ageRange": "18 - 22 tuổi", "income": "Thấp - Trung bình", "needs": "Giá hợp lý, tiện lợi, hợp xu hướng mạng xã hội", "channel": "TikTok, Facebook, Shopee" },
     { "id": 2, "name": "Nhân viên văn phòng", "ageRange": "23 - 35 tuổi", "income": "Trung bình - Khá", "needs": "Tiết kiệm thời gian, chất lượng ổn định, giao nhanh", "channel": "LinkedIn, Facebook, Ứng dụng giao hàng" },
-    { "id": 3, "name": "Gia đình trẻ", "ageRange": "27 - 40 tuổi", "income": "Khá", "needs": "An toàn sức khỏe, gói tiết kiệm, uy tín thương hiệu", "channel": "TV, Siêu thị, YouTube" },
-    { "id": 4, "name": "Gen Z yêu thể thao", "ageRange": "18 - 26 tuổi", "income": "Trung bình", "needs": "Năng động, thiết kế cá tính, cộng đồng truyền cảm hứng", "channel": "Instagram, TikTok, Strava" },
+    { "id": 3, "name": "Gia đình trẻ", "ageRange": "27 - 40 tuổi", "income": "Khá", "needs": "An toàn sức khỏe, gói tiết kiệm, uy tín thương hiệu", "channel": "Truyền hình, siêu thị, YouTube" },
+    { "id": 4, "name": "Thế hệ Z yêu thể thao", "ageRange": "18 - 26 tuổi", "income": "Trung bình", "needs": "Năng động, thiết kế cá tính, cộng đồng truyền cảm hứng", "channel": "Instagram, TikTok, ứng dụng chạy bộ" },
     { "id": 5, "name": "Chủ quán nhỏ", "ageRange": "28 - 45 tuổi", "income": "Khá", "needs": "Giá sỉ ổn định, hỗ trợ giao định kỳ, tư vấn bán hàng", "channel": "Zalo OA, Hội nhóm kinh doanh" }
   ],
   "exercises": [
@@ -210,7 +210,7 @@
       "dueDate": "2026-10-30",
       "maxScore": 10,
       "status": "open",
-      "prompt": "Đề xuất thông điệp chính, 2 kênh truyền thông và 1 hoạt động khuyến mãi thu hút Gen Z.",
+      "prompt": "Đề xuất thông điệp chính, 2 kênh truyền thông và 1 hoạt động khuyến mãi thu hút Thế hệ Z.",
       "createdAt": "2026-09-26"
     },
     {
@@ -243,7 +243,7 @@
       "studentId": 2,
       "studentName": "Trần Quốc Bảo",
       "submittedAt": "2026-10-02",
-      "content": "Cà phê Mộc An dễ pha, bao bì đơn giản. Có thể in thêm mã QR hướng dẫn cách pha lạnh cold brew.",
+      "content": "Cà phê Mộc An dễ pha, bao bì đơn giản. Có thể in thêm mã QR hướng dẫn cách ủ lạnh.",
       "status": "graded",
       "score": 8,
       "feedback": "Ý tưởng tốt, cần nói rõ thêm lợi ích so với cà phê hòa tan."
@@ -287,7 +287,7 @@
       "studentId": 4,
       "studentName": "Phạm Đức Huy",
       "submittedAt": "2026-10-05",
-      "content": "Kênh website đặt định kỳ theo tháng kết hợp quầy sampling tại sảnh tòa nhà giúp giữ chân khách hàng quen.",
+      "content": "Kênh trang web đặt định kỳ theo tháng kết hợp quầy dùng thử tại sảnh tòa nhà giúp giữ chân khách hàng quen.",
       "status": "graded",
       "score": 5,
       "feedback": "Chưa làm rõ quy trình giao hàng lạnh/bảo quản và lý do chọn kênh."
@@ -298,7 +298,7 @@
       "studentId": 5,
       "studentName": "Võ Ngọc Mai",
       "submittedAt": "2026-10-06",
-      "content": "Thông điệp 'Chọn nhẹ, sống xanh'. Chạy video ngắn TikTok với KOC sinh viên và tặng voucher 15% cho ảnh checkin.",
+      "content": "Thông điệp 'Chọn nhẹ, sống xanh'. Chạy video ngắn TikTok với người tiêu dùng gương mẫu là sinh viên và tặng mã giảm giá 15% cho ảnh điểm danh.",
       "status": "pending",
       "score": null,
       "feedback": ""
@@ -320,7 +320,7 @@
       "studentId": 3,
       "studentName": "Lê Thu Hà",
       "submittedAt": "2026-10-05",
-      "content": "Tập trung quảng cáo Facebook và minigame chia sẻ bài viết trên fanpage trường.",
+      "content": "Tập trung quảng cáo Facebook và trò chơi tương tác chia sẻ bài viết trên trang Facebook của trường.",
       "status": "graded",
       "score": 6.5,
       "feedback": "Cần thêm mục tiêu đo lường cụ thể (lượt tiếp cận, chuyển đổi)."

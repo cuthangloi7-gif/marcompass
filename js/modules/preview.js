@@ -74,7 +74,6 @@ function renderContent() {
       <div class="mc-p-card-head">
         <span class="mc-p-card-icon" aria-hidden="true">${guide.icon}</span>
         <div>
-          <span class="mc-p-card-en">${guide.en}</span>
           <h3>${guide.name}</h3>
         </div>
       </div>

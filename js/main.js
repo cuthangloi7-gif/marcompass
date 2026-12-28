@@ -197,7 +197,7 @@ function renderHeader(user, active, isStudentPage) {
   return `<header class="mc-navbar">
     <div class="container mc-navbar-inner">
       ${brandMarkup(pageUrl("index.html"))}
-      <button type="button" class="mc-nav-toggle" id="mcNavToggle" aria-expanded="false" aria-controls="mcNavMenu" aria-label="Mở menu điều hướng">
+      <button type="button" class="mc-nav-toggle" id="mcNavToggle" aria-expanded="false" aria-controls="mcNavMenu" aria-label="Mở danh mục điều hướng">
         <span class="mc-nav-toggle-open">${icon("menu", 22)}</span>
         <span class="mc-nav-toggle-close">${icon("close", 22)}</span>
       </button>
@@ -312,13 +312,13 @@ export function initLayout({ active = "", requireAuth = false, role = "" } = {})
     toggle.addEventListener("click", () => {
       const open = menu.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Đóng menu điều hướng" : "Mở menu điều hướng");
+      toggle.setAttribute("aria-label", open ? "Đóng danh mục điều hướng" : "Mở danh mục điều hướng");
     });
     menu.addEventListener("click", (event) => {
       if (event.target.closest("a")) {
         menu.classList.remove("is-open");
         toggle.setAttribute("aria-expanded", "false");
-        toggle.setAttribute("aria-label", "Mở menu điều hướng");
+        toggle.setAttribute("aria-label", "Mở danh mục điều hướng");
       }
     });
   }

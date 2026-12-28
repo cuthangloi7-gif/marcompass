@@ -174,7 +174,7 @@ function editorMarkup(c, mix) {
   return `<div class="mc-editor-head mc-p-${key}">
       <span class="mc-editor-icon" aria-hidden="true">${g.icon}</span>
       <div>
-        <span class="mc-editor-sub">Bước ${idx + 1}/4 · ${g.en}</span>
+        <span class="mc-editor-sub">Bước ${idx + 1}/4</span>
         <h3 class="mc-editor-title" id="editorTitle">${g.name}</h3>
       </div>
     </div>

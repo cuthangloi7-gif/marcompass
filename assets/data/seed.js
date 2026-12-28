@@ -1,22 +1,22 @@
 const questionsFor = (brand) => [
   {
     key: "product",
-    label: "Sản phẩm (Product)",
+    label: "Sản phẩm",
     hint: "Khách hàng mua gì? Danh mục, bao bì, lợi ích nổi bật của " + brand + "?"
   },
   {
     key: "price",
-    label: "Giá (Price)",
+    label: "Giá",
     hint: "Mức giá, chiến lược giá và ưu đãi của " + brand + "?"
   },
   {
     key: "place",
-    label: "Phân phối (Place)",
+    label: "Phân phối",
     hint: "Kênh bán và điểm tiếp cận khách hàng của " + brand + "?"
   },
   {
     key: "promotion",
-    label: "Truyền thông (Promotion)",
+    label: "Truyền thông",
     hint: "Hoạt động quảng bá, xúc tiến và thông điệp của " + brand + "?"
   }
 ];
@@ -111,7 +111,7 @@ export const SEED = {
       id: 2,
       courseId: 1,
       order: 2,
-      title: "Chương 2: Phân khúc & Định vị (STP)",
+      title: "Chương 2: Phân khúc & Định vị",
       summary: "Chia thị trường thành các phân khúc, lựa chọn phân khúc mục tiêu và định vị thương hiệu trong tâm trí khách hàng.",
       example: "Highlands Coffee nhắm đến sinh viên và dân văn phòng thành thị muốn không gian làm việc thoải mái.",
       lessons: 6,
@@ -125,8 +125,8 @@ export const SEED = {
       courseId: 1,
       order: 3,
       title: "Chương 3: Chiến lược 4P",
-      summary: "Phối thức tiếp thị: Sản phẩm (Product), Giá (Price), Phân phối (Place) và Truyền thông (Promotion).",
-      example: "Ecom Coffee kết hợp cà phê hạt rang xay (Product), giá sinh viên (Price), bán tại trường & trực tuyến (Place) và voucher mạng xã hội (Promotion).",
+      summary: "Phối thức tiếp thị: Sản phẩm, Giá, Phân phối và Truyền thông.",
+      example: "Ecom Coffee kết hợp cà phê hạt rang xay, giá sinh viên, bán tại trường & trực tuyến và mã giảm giá mạng xã hội.",
       lessons: 8,
       durationMinutes: 90,
       icon: "🧩",
@@ -139,7 +139,7 @@ export const SEED = {
       order: 4,
       title: "Chương 4: Hành trình khách hàng & Đo lường",
       summary: "Hành trình khách hàng qua 5 giai đoạn, điểm chạm cảm xúc và các chỉ số đo lường hiệu quả tiếp thị.",
-      example: "Shopee tối ưu hành trình từ quảng cáo flash sale đến trải nghiệm freeship và nhắc mua lại qua ứng dụng.",
+      example: "Shopee tối ưu hành trình từ quảng cáo giờ giảm giá chớp nhoáng đến trải nghiệm giao hàng miễn phí và nhắc mua lại qua ứng dụng.",
       lessons: 5,
       durationMinutes: 55,
       icon: "🗺️",
@@ -151,8 +151,8 @@ export const SEED = {
       courseId: 1,
       order: 5,
       title: "Chương 5: Thương hiệu & Truyền thông tích hợp",
-      summary: "Xây dựng thương hiệu và phối hợp các kênh truyền thông (IMC) để tạo trải nghiệm nhất quán cho khách hàng.",
-      example: "Coolmate đồng bộ thông điệp thương hiệu trên website D2C, sàn TMĐT và chuỗi video ngắn TikTok.",
+      summary: "Xây dựng thương hiệu và phối hợp các kênh truyền thông để tạo trải nghiệm nhất quán cho khách hàng.",
+      example: "Coolmate đồng bộ thông điệp thương hiệu trên trang web D2C, sàn TMĐT và chuỗi video ngắn TikTok.",
       lessons: 4,
       durationMinutes: 50,
       icon: "📣",
@@ -180,7 +180,7 @@ export const SEED = {
     },
     {
       id: 2,
-      name: "Gen Z sống ảo",
+      name: "Thế hệ Z sống ảo",
       emoji: "📱",
       age: "16–24",
       income: "Phụ thuộc gia đình",
@@ -221,7 +221,7 @@ export const SEED = {
       y: 0.74,
       color: "#f59e0b",
       quote: "Cả nhà cùng dùng nên phải an toàn, tiết kiệm và tiện mua.",
-      needs: "Sản phẩm an toàn cho gia đình, giá trị sử dụng cao, mua theo combo và giao hàng nhanh.",
+      needs: "Sản phẩm an toàn cho gia đình, giá trị sử dụng cao, mua theo gói kết hợp và giao hàng nhanh.",
       painPoints: "Lo ngại hàng giả, ít thời gian đi chợ, muốn mua trực tuyến nhưng cần nơi tin cậy.",
       behavior: "Tham khảo kinh nghiệm trong hội nhóm gia đình, trung thành với thương hiệu uy tín, chú trọng ưu đãi.",
       channels: "Facebook hội nhóm gia đình, Zalo, siêu thị, sàn thương mại điện tử."
@@ -239,8 +239,8 @@ export const SEED = {
       quote: "Đầu tư cho sức khỏe nên cần sản phẩm chuyên dụng, hiệu năng tốt.",
       needs: "Sản phẩm chuyên dụng, hiệu năng tốt, tư vấn chuyên môn và cộng đồng cùng đam mê.",
       painPoints: "Sợ mua nhầm size hoặc sản phẩm không phù hợp, thiếu nơi trải nghiệm thử trước khi mua.",
-      behavior: "Theo dõi reviewer và chuyên gia, sẵn sàng trả giá cao cho chất lượng, tham gia cộng đồng thể thao.",
-      channels: "YouTube, Strava, TikTok, website chuyên sản phẩm."
+      behavior: "Theo dõi người đánh giá và chuyên gia, sẵn sàng trả giá cao cho chất lượng, tham gia cộng đồng thể thao.",
+      channels: "YouTube, Strava, TikTok, trang web chuyên sản phẩm."
     }
   ],
 
@@ -274,7 +274,7 @@ export const SEED = {
       isPublic: true,
       createdBy: 4,
       summary:
-        "Thương hiệu trà sữa tươi ủ lạnh với ly giấy thân thiện môi trường, hướng tới Gen Z yêu câu chuyện xanh và trải nghiệm đăng ảnh đẹp.",
+        "Thương hiệu trà sữa tươi ủ lạnh với ly giấy thân thiện môi trường, hướng tới Thế hệ Z yêu câu chuyện xanh và trải nghiệm đăng ảnh đẹp.",
       createdAt: "2026-11-05T08:00:00.000Z"
     },
     {
@@ -322,7 +322,7 @@ export const SEED = {
       isPublic: true,
       createdBy: 4,
       summary:
-        "Bộ dưỡng da thuần chay từ nguyên liệu Việt (nghệ, rau má, hoa hồng), bao bì thủy tinh tái chế, xây dựng niềm tin qua livestream và chia sẻ của khách hàng thật.",
+        "Bộ dưỡng da thuần chay từ nguyên liệu Việt (nghệ, rau má, hoa hồng), bao bì thủy tinh tái chế, xây dựng niềm tin qua buổi phát trực tiếp và chia sẻ của khách hàng thật.",
       createdAt: "2026-10-20T08:00:00.000Z"
     },
     {
@@ -344,7 +344,7 @@ export const SEED = {
     {
       id: 7,
       name: "Sổ tay học tập Nota",
-      brand: "Nota Studio",
+      brand: "Nota",
       industry: "Giáo dục",
       icon: "📒",
       color: "sky",
@@ -354,7 +354,7 @@ export const SEED = {
       isPublic: false,
       createdBy: 1,
       summary:
-        "Sổ tay học tập bìa cứng kèm sticker và lịch học tuần dành cho sinh viên — chiến dịch đang được xây dựng theo từng nhánh 4P.",
+        "Sổ tay học tập bìa cứng kèm nhãn dán và lịch học tuần dành cho sinh viên — chiến dịch đang được xây dựng theo từng nhánh 4P.",
       createdAt: "2026-12-16T08:00:00.000Z"
     },
     {
@@ -375,7 +375,7 @@ export const SEED = {
     },
     {
       id: 9,
-      name: "Cơm healthy GreenBox",
+      name: "Cơm lành mạnh GreenBox",
       brand: "GreenBox",
       industry: "Ẩm thực",
       icon: "🥗",
@@ -386,7 +386,7 @@ export const SEED = {
       isPublic: true,
       createdBy: 4,
       summary:
-        "Suất ăn healthy giao văn phòng: thực đơn 4 tuần xoay vòng, calo công khai từng món, đặt theo gói tuần — giải bài 'ăn gì buổi trưa' của dân công sở.",
+        "Suất ăn lành mạnh giao văn phòng: thực đơn 4 tuần xoay vòng, calo công khai từng món, đặt theo gói tuần — giải bài 'ăn gì buổi trưa' của dân công sở.",
       createdAt: "2026-12-12T08:00:00.000Z"
     },
     {
@@ -402,7 +402,7 @@ export const SEED = {
       isPublic: true,
       createdBy: 4,
       summary:
-        "Ví điện tử cho Gen Z: hoàn tiền tự động khi nạp game, chia tiền nhóm bạn, giao diện meme hóa — kế hoạch tung thị trường qua đại sứ sinh viên.",
+        "Ví điện tử cho Thế hệ Z: hoàn tiền tự động khi nạp trò chơi, chia tiền nhóm bạn, giao diện hài hước — kế hoạch tung thị trường qua đại sứ sinh viên.",
       createdAt: "2026-12-18T08:00:00.000Z"
     }
   ],
@@ -412,25 +412,25 @@ export const SEED = {
       id: 1,
       campaignId: 1,
       product:
-        "Cà phê hạt Arabica – Robusta rang xay nguyên chất, đóng gói túi giấy kraft 250g và 500g, có lựa chọn hạt xay sẵn theo phong cách pha (phin, máy, cold brew).",
+        "Cà phê hạt Arabica – Robusta rang xay nguyên chất, đóng gói túi giấy nâu 250g và 500g, có lựa chọn hạt xay sẵn theo phong cách pha (phin, máy, ủ lạnh).",
       price:
-        "Giá lẻ 85.000đ/250g và 160.000đ/500g; combo 2 túi 250g 150.000đ; sinh viên giảm 10% khi đưa thẻ sinh viên.",
+        "Giá lẻ 85.000đ/250g và 160.000đ/500g; gói kết hợp 2 túi 250g 150.000đ; sinh viên giảm 10% khi đưa thẻ sinh viên.",
       place:
-        "Cửa hàng tại khuôn viên trường, kênh trực tuyến (website, Shopee, Facebook/Zalo) và phối hợp với 3 quán cà phê trong khu vực.",
+        "Cửa hàng tại khuôn viên trường, kênh trực tuyến (trang web, Shopee, Facebook/Zalo) và phối hợp với 3 quán cà phê trong khu vực.",
       promotion:
-        "Chiến dịch “Một ly tỉnh táo”: tặng voucher cho lần mua đầu, review trên fanpage nhận quà, quảng cáo nhắm mục tiêu sinh viên trên Facebook và TikTok."
+        "Chiến dịch “Một ly tỉnh táo”: tặng mã giảm giá cho lần mua đầu, đánh giá trên trang Facebook nhận quà, quảng cáo nhắm mục tiêu sinh viên trên Facebook và TikTok."
     },
     {
       id: 2,
       campaignId: 2,
       product:
-        "Trà sữa tươi ủ lạnh vị trà lài, trà xanh matcha và trà đào; topping trân châu giòn, thạch trái cây; ly giấy thân thiện với môi trường.",
+        "Trà sữa tươi ủ lạnh vị trà lài, trà xanh và trà đào; kèm trân châu giòn, thạch trái cây; ly giấy thân thiện với môi trường.",
       price:
-        "35.000đ – 55.000đ/ly; combo 2 ly 90.000đ; thẻ tích điểm mua 5 ly tặng 1 ly.",
+        "35.000đ – 55.000đ/ly; gói kết hợp 2 ly 90.000đ; thẻ tích điểm mua 5 ly tặng 1 ly.",
       place:
-        "Chuỗi 2 cửa hàng gần trường đại học, đặt qua GrabFood/ShopeeFood, fanpage nhận đơn theo nhóm.",
+        "Chuỗi 2 cửa hàng gần trường đại học, đặt qua GrabFood/ShopeeFood, trang Facebook nhận đơn theo nhóm.",
       promotion:
-        "Minigame “Đoán vị trà” trên TikTok, mã giảm 20% cho đơn đầu qua ứng dụng, hợp tác KOL học sinh – sinh viên địa phương."
+        "Trò chơi tương tác “Đoán vị trà” trên TikTok, mã giảm 20% cho đơn đầu qua ứng dụng, hợp tác người có sức ảnh hưởng là học sinh – sinh viên địa phương."
     },
     {
       id: 3,
@@ -440,9 +440,9 @@ export const SEED = {
       price:
         "1.290.000đ/đôi; ưu đãi ra mắt 999.000đ cho 100 đơn đầu tiên; hỗ trợ trả góp 0%.",
       place:
-        "Bán trực tuyến trên website và sàn thương mại điện tử, phòng thử giày tại 2 cửa hàng, chạy thử miễn phí tại công viên cuối tuần.",
+        "Bán trực tuyến trên trang web và sàn thương mại điện tử, phòng thử giày tại 2 cửa hàng, chạy thử miễn phí tại công viên cuối tuần.",
       promotion:
-        "Thử thách “Chạy 30 ngày đổi dáng”, tài trợ giải chạy sinh viên, video đánh giá của reviewer chạy bộ trên YouTube và TikTok."
+        "Thử thách “Chạy 30 ngày đổi dáng”, tài trợ giải chạy sinh viên, video của người đánh giá sản phẩm chạy bộ trên YouTube và TikTok."
     },
     {
       id: 4,
@@ -452,21 +452,21 @@ export const SEED = {
       price:
         "Miễn phí 7 ngày dùng thử; gói tháng 99.000đ, gói năm 799.000đ, ưu đãi nhóm cho câu lạc bộ.",
       place:
-        "Phát hành trên App Store, Google Play và web; hợp tác với trung tâm ngoại ngữ và CLB tiếng Anh các trường.",
+        "Phát hành trên App Store, Google Play và trang web; hợp tác với trung tâm ngoại ngữ và CLB tiếng Anh các trường.",
       promotion:
-        "Cuộc thi “30 ngày nói tiếng Anh” trên TikTok, mã giới thiệu tặng 1 tháng Premium cho cả hai người, email tiếp thị theo lộ trình học."
+        "Cuộc thi “30 ngày nói tiếng Anh” trên TikTok, mã giới thiệu tặng 1 tháng gói cao cấp cho cả hai người, thư điện tử tiếp thị theo lộ trình học."
     },
     {
       id: 5,
       campaignId: 5,
       product:
-        "Bộ dưỡng da thuần chay: xà phòng nghệ – rau má, serum hoa hồng, kem dưỡng ẩm bơ hạt mỡ, bao bì thủy tinh tái chế.",
+        "Bộ dưỡng da thuần chay: xà phòng nghệ – rau má, tinh chất hoa hồng, kem dưỡng ẩm bơ hạt mỡ, bao bì thủy tinh tái chế.",
       price:
-        "Xà phòng 65.000đ, serum 185.000đ, kem dưỡng 165.000đ; set đủ bộ 380.000đ.",
+        "Xà phòng 65.000đ, tinh chất 185.000đ, kem dưỡng 165.000đ; gói đủ bộ 380.000đ.",
       place:
-        "Cửa hàng trực tuyến, các phiên livestream trên Facebook/TikTok Shop và đại lý mỹ phẩm thiên nhiên địa phương.",
+        "Cửa hàng trực tuyến, các phiên buổi phát trực tiếp trên Facebook/TikTok Shop và đại lý mỹ phẩm thiên nhiên địa phương.",
       promotion:
-        "Livestream “Làn da thuần chay” mỗi tuần, trải nghiệm mẫu thử cho thành viên và chia sẻ câu chuyện làm nên thương hiệu trên fanpage."
+        "Buổi phát trực tiếp “Làn da thuần chay” mỗi tuần, trải nghiệm mẫu thử cho thành viên và chia sẻ câu chuyện làm nên thương hiệu trên trang Facebook."
     },
     {
       id: 6,
@@ -476,7 +476,7 @@ export const SEED = {
       price:
         "Gạo ST25 160.000đ/5kg, gạo lứt 130.000đ/5kg; mua 2 túi giảm 10%, miễn phí giao hàng nội thành.",
       place:
-        "Kênh trực tuyến, siêu thị mini, đại lý thực phẩm sạch và trạm gạo tự động tại các chung cư.",
+        "Kênh trực tuyến, siêu thị thu nhỏ, đại lý thực phẩm sạch và trạm gạo tự động tại các chung cư.",
       promotion:
         "Chiến dịch “Bữa cơm nhà Việt”: kể câu chuyện nông dân trên bao bì, mã giảm giá cho lần mua đầu, quảng cáo trên các hội nhóm gia đình."
     },
@@ -484,12 +484,12 @@ export const SEED = {
       id: 7,
       campaignId: 7,
       product:
-        "Sổ tay học tập bìa cứng 200 trang giấy kraft, kèm sticker đánh dấu và lịch học tuần.",
-      price: "79.000đ/cuốn; combo 2 cuốn 140.000đ.",
+        "Sổ tay học tập bìa cứng 200 trang giấy nâu, kèm nhãn dán đánh dấu và lịch học tuần.",
+      price: "79.000đ/cuốn; gói kết hợp 2 cuốn 140.000đ.",
       place:
-        "Bán tại quầy văn phòng phẩm ký túc xá, fanpage nhận đơn theo lớp và gian hàng Shopee dịp đầu học kỳ.",
+        "Bán tại quầy văn phòng phẩm ký túc xá, trang Facebook nhận đơn theo lớp và gian hàng Shopee dịp đầu học kỳ.",
       promotion:
-        "Chiến dịch “Đi kèm deadline”: ảnh check-in góc học tập nhận ưu đãi, tặng bookmark khi review, combo đầu năm học cho tân sinh viên."
+        "Chiến dịch “Đi kèm hạn chót”: ảnh điểm danh góc học tập nhận ưu đãi, tặng thẻ đánh dấu khi đánh giá, gói kết hợp đầu năm học cho tân sinh viên."
     },
     {
       id: 8,
@@ -497,9 +497,9 @@ export const SEED = {
       product:
         "Thức ăn hạt cho mèo công thức nhiều đạm (gà, cá hồi), ít ngũ cốc, bổ sung taurine và omega-3; đóng túi 2kg/5kg có khóa zip.",
       price:
-        "245.000đ/túi 2kg; gói giao định kỳ hàng tháng giảm 15%, miễn phí ship từ 400.000đ.",
+        "245.000đ/túi 2kg; gói giao định kỳ hàng tháng giảm 15%, miễn phí giao hàng từ 400.000đ.",
       place:
-        "Website đăng ký gói định kỳ, Shopee/TikTok Shop, phòng khám thú y và cửa hàng pet shop nội khu chung cư.",
+        "Trang web đăng ký gói định kỳ, Shopee/TikTok Shop, phòng khám thú y và cửa hàng pet shop nội khu chung cư.",
       promotion:
         "Chuỗi video “Bữa ăn của boss” trên TikTok, hộp dùng thử 500g giá 1k cho khách mới, tặngSetName bát ăn cho gói định kỳ 6 tháng."
     },
@@ -507,55 +507,55 @@ export const SEED = {
       id: 9,
       campaignId: 9,
       product:
-        "Suất ăn healthy cân đối đạm – bột đường chậm – rau, calo công khai 450–600 kcal mỗi món, thực đơn 4 tuần xoay vòng, hộp giấy tái chế.",
+        "Suất ăn lành mạnh cân đối đạm – bột đường chậm – rau, calo công khai 450–600 kcal mỗi món, thực đơn 4 tuần xoay vòng, hộp giấy tái chế.",
       price:
         "55.000đ–75.000đ/suất lẻ; gói tuần 5 bữa 265.000đ, gói tháng 990.000đ kèm tư vấn dinh dưỡng.",
       place:
-        "Đặt qua website/ứng dụng, giao giờ trưa tại tòa nhà văn phòng quận Cầu Giấy và Thanh Xuân, điểm nhận tập trung tại công ty đối tác.",
+        "Đặt qua trang web/ứng dụng, giao giờ trưa tại tòa nhà văn phòng quận Cầu Giấy và Thanh Xuân, điểm nhận tập trung tại công ty đối tác.",
       promotion:
-        "Chiến dịch “Trưa nhẹ người”: dùng thử bữa đầu 9.000đ, mã giới thiệu giảm 30.000đ cho cả hai, KOL dân văn phòng review calo thực tế."
+        "Chiến dịch “Trưa nhẹ người”: dùng thử bữa đầu 9.000đ, mã giới thiệu giảm 30.000đ cho cả hai, người có sức ảnh hưởng dân văn phòng đánh giá calo thực tế."
     },
     {
       id: 10,
       campaignId: 10,
       product:
-        "Ví điện tử nạp – chuyển – thanh toán nhanh, hoàn tiền tự động khi nạp game, tính năng chia tiền nhóm và giao diện tùy biến theo meme.",
+        "Ví điện tử nạp – chuyển – thanh toán nhanh, hoàn tiền tự động khi nạp trò chơi, tính năng chia tiền nhóm và giao diện tùy biến theo ảnh chế.",
       price:
         "Miễn phí giao dịch cơ bản; phí rút nhanh 0,5%; gói PayGo+ 19.000đ/tháng tăng hoàn tiền lên 5%.",
       place:
         "Tải trên App Store/Google Play, liên kết quầy tạp hóa chuỗi sinh viên, điểm QR tại căng-tin và ký túc xá.",
       promotion:
-        "Đại sứ sinh viên từng trường, mini-game “Săn ví phát lộc” đầu học kỳ, quà giới thiệu 50.000đ cho cả hai, tài trợ giải bóng đá sinh viên."
+        "Đại sứ sinh viên từng trường, trò chơi tương tác “Săn ví phát lộc” đầu học kỳ, quà giới thiệu 50.000đ cho cả hai, tài trợ giải bóng đá sinh viên."
     }
   ],
 
   journeys: [
-    { id: 1, campaignId: 1, stage: "Nhận biết", touchpoint: "Fanpage Facebook & TikTok Ecom Coffee", emotion: "Tò mò", marketingTask: "Đăng video rang cà phê và câu chuyện hạt cà phê Việt.", order: 1 },
-    { id: 2, campaignId: 1, stage: "Cân nhắc", touchpoint: "Website và bài review trong group sinh viên", emotion: "Phân vân", marketingTask: "Cung cấp bảng so sánh hạt Arabica – Robusta và ưu đãi dùng thử.", order: 2 },
+    { id: 1, campaignId: 1, stage: "Nhận biết", touchpoint: "Trang Facebook & TikTok Ecom Coffee", emotion: "Tò mò", marketingTask: "Đăng video rang cà phê và câu chuyện hạt cà phê Việt.", order: 1 },
+    { id: 2, campaignId: 1, stage: "Cân nhắc", touchpoint: "Trang web và bài đánh giá trong nhóm sinh viên", emotion: "Phân vân", marketingTask: "Cung cấp bảng so sánh hạt Arabica – Robusta và ưu đãi dùng thử.", order: 2 },
     { id: 3, campaignId: 1, stage: "Mua", touchpoint: "Gian hàng trong khuôn viên trường & Shopee", emotion: "Hào hứng", marketingTask: "Ưu đãi sinh viên 10%, tư vấn chọn hạt xay tại quầy.", order: 3 },
     { id: 4, campaignId: 1, stage: "Dùng", touchpoint: "Bao bì có hướng dẫn pha phin/máy", emotion: "Hài lòng", marketingTask: "Gửi tin nhắn hướng dẫn pha kèm video ngắn sau khi mua.", order: 4 },
     { id: 5, campaignId: 1, stage: "Trung thành", touchpoint: "Nhóm Zalo “Cộng đồng yêu cà phê Ecom”", emotion: "Trung thành", marketingTask: "Thẻ tích điểm, thông báo hạt mới và mời workshop pha chế.", order: 5 },
 
-    { id: 6, campaignId: 2, stage: "Nhận biết", touchpoint: "Video TikTok “Trà lài ủ lạnh”", emotion: "Tò mò", marketingTask: "Hợp tác KOL học đường review đồ uống mùa hè.", order: 1 },
-    { id: 7, campaignId: 2, stage: "Cân nhắc", touchpoint: "Fanpage và menu trực tuyến", emotion: "Hào hứng", marketingTask: "Bảng vị trà dễ chọn và combo 2 ly tiết kiệm.", order: 2 },
+    { id: 6, campaignId: 2, stage: "Nhận biết", touchpoint: "Video TikTok “Trà lài ủ lạnh”", emotion: "Tò mò", marketingTask: "Hợp tác người có sức ảnh hưởng trong trường học đánh giá đồ uống mùa hè.", order: 1 },
+    { id: 7, campaignId: 2, stage: "Cân nhắc", touchpoint: "Trang Facebook và thực đơn trực tuyến", emotion: "Hào hứng", marketingTask: "Bảng vị trà dễ chọn và gói kết hợp 2 ly tiết kiệm.", order: 2 },
     { id: 8, campaignId: 2, stage: "Mua", touchpoint: "Cửa hàng gần trường & ứng dụng giao hàng", emotion: "Phân vân", marketingTask: "Đặt nhóm trước 15 phút, mã giảm 20% cho đơn đầu.", order: 3 },
-    { id: 9, campaignId: 2, stage: "Dùng", touchpoint: "Ly giấy có mã QR tích điểm", emotion: "Hài lòng", marketingTask: "Hướng dẫn tích điểm và giới thiệu bạn bè nhận thêm topping.", order: 4 },
+    { id: 9, campaignId: 2, stage: "Dùng", touchpoint: "Ly giấy có mã QR tích điểm", emotion: "Hài lòng", marketingTask: "Hướng dẫn tích điểm và giới thiệu bạn bè nhận thêm món kèm.", order: 4 },
     { id: 10, campaignId: 2, stage: "Trung thành", touchpoint: "Nhóm Zalo nhận ưu đãi thành viên", emotion: "Trung thành", marketingTask: "Mua 5 tặng 1, mời thử vị trà mới sớm hơn.", order: 5 },
 
     { id: 11, campaignId: 3, stage: "Nhận biết", touchpoint: "TikTok và giải chạy sinh viên", emotion: "Hào hứng", marketingTask: "Tài trợ giải chạy và video thử thách “Chạy 30 ngày đổi dáng”.", order: 1 },
-    { id: 12, campaignId: 3, stage: "Cân nhắc", touchpoint: "Website so sánh đệm giày & review", emotion: "Phân vân", marketingTask: "Tổ chức buổi chạy thử miễn phí tại công viên cuối tuần.", order: 2 },
-    { id: 13, campaignId: 3, stage: "Mua", touchpoint: "Website, sàn TMĐT và phòng thử giày", emotion: "Hào hứng", marketingTask: "Ưu đãi 100 đơn đầu và trả góp 0%.", order: 3 },
+    { id: 12, campaignId: 3, stage: "Cân nhắc", touchpoint: "Trang web so sánh đệm giày & đánh giá", emotion: "Phân vân", marketingTask: "Tổ chức buổi chạy thử miễn phí tại công viên cuối tuần.", order: 2 },
+    { id: 13, campaignId: 3, stage: "Mua", touchpoint: "Trang web, sàn TMĐT và phòng thử giày", emotion: "Hào hứng", marketingTask: "Ưu đãi 100 đơn đầu và trả góp 0%.", order: 3 },
     { id: 14, campaignId: 3, stage: "Dùng", touchpoint: "Hộp giày kèm tất & lịch chạy", emotion: "Hài lòng", marketingTask: "Hướng dẫn bảo quản, mời vào cộng đồng Strava VeloRun.", order: 4 },
     { id: 15, campaignId: 3, stage: "Trung thành", touchpoint: "CLB chạy VeloRun hàng tuần", emotion: "Trung thành", marketingTask: "Thử thách nâng cấp giày, quà cho thành viên chạy đủ 100km.", order: 5 },
 
     { id: 16, campaignId: 4, stage: "Nhận biết", touchpoint: "Quảng cáo TikTok “30 ngày nói tiếng Anh”", emotion: "Tò mò", marketingTask: "Tổ chức cuộc thi thử thách nói tiếng Anh 30 ngày.", order: 1 },
-    { id: 17, campaignId: 4, stage: "Cân nhắc", touchpoint: "App Store/Google Play và lớp học thử", emotion: "Phân vân", marketingTask: "Dùng thử 7 ngày Premium, mã giới thiệu tặng 1 tháng.", order: 2 },
+    { id: 17, campaignId: 4, stage: "Cân nhắc", touchpoint: "Cửa hàng ứng dụng/Google Play và lớp học thử", emotion: "Phân vân", marketingTask: "Dùng thử 7 ngày Premium, mã giới thiệu tặng 1 tháng.", order: 2 },
     { id: 18, campaignId: 4, stage: "Mua", touchpoint: "Trang thanh toán trong ứng dụng", emotion: "Hào hứng", marketingTask: "Gói năm 799.000đ, ưu đãi nhóm cho câu lạc bộ.", order: 3 },
     { id: 19, campaignId: 4, stage: "Dùng", touchpoint: "Thông báo nhắc học hằng ngày", emotion: "Hài lòng", marketingTask: "Lộ trình cá nhân hóa và thử thách mỗi tuần.", order: 4 },
     { id: 20, campaignId: 4, stage: "Trung thành", touchpoint: "Cộng đồng học viên trên Discord/Facebook", emotion: "Trung thành", marketingTask: "Kèm cặp gia hạn gói và mời bạn bè nhận quà.", order: 5 },
 
-    { id: 21, campaignId: 5, stage: "Nhận biết", touchpoint: "Livestream “Làn da thuần chay”", emotion: "Tò mò", marketingTask: "Livestream mỗi tuần, kể câu chuyện nguyên liệu Việt.", order: 1 },
-    { id: 22, campaignId: 5, stage: "Cân nhắc", touchpoint: "Fanpage và nhóm review mỹ phẩm", emotion: "Phân vân", marketingTask: "Gửi mẫu thử và chia sẻ câu chuyện khách hàng thật.", order: 2 },
+    { id: 21, campaignId: 5, stage: "Nhận biết", touchpoint: "Buổi phát trực tiếp “Làn da thuần chay”", emotion: "Tò mò", marketingTask: "Buổi phát trực tiếp mỗi tuần, kể câu chuyện nguyên liệu Việt.", order: 1 },
+    { id: 22, campaignId: 5, stage: "Cân nhắc", touchpoint: "Trang Facebook và nhóm đánh giá mỹ phẩm", emotion: "Phân vân", marketingTask: "Gửi mẫu thử và chia sẻ câu chuyện khách hàng thật.", order: 2 },
     { id: 23, campaignId: 5, stage: "Mua", touchpoint: "TikTok Shop & cửa hàng trực tuyến", emotion: "Hào hứng", marketingTask: "Set đủ bộ 380.000đ, miễn phí giao hàng đơn đầu.", order: 3 },
     { id: 24, campaignId: 5, stage: "Dùng", touchpoint: "Thẻ hướng dẫn quy trình 3 bước", emotion: "Hài lòng", marketingTask: "Hướng dẫn sử dụng kèm mã QR và chăm sóc trực tuyến.", order: 4 },
     { id: 25, campaignId: 5, stage: "Trung thành", touchpoint: "Nhóm thành viên Mộc An", emotion: "Trung thành", marketingTask: "Ưu đãi thành viên, ưu tiên trải nghiệm sản phẩm mới.", order: 5 },
@@ -563,28 +563,28 @@ export const SEED = {
     { id: 26, campaignId: 6, stage: "Nhận biết", touchpoint: "Quảng cáo trên hội nhóm gia đình", emotion: "Tò mò", marketingTask: "Chia sẻ câu chuyện nông dân trồng lúa ST25.", order: 1 },
     { id: 27, campaignId: 6, stage: "Cân nhắc", touchpoint: "Siêu thị mini & trang shop trực tuyến", emotion: "Phân vân", marketingTask: "Cho thử gạo nấu sẵn tại quầy, giới thiệu mã truy xuất nguồn gốc.", order: 2 },
     { id: 28, campaignId: 6, stage: "Mua", touchpoint: "Kênh trực tuyến, siêu thị, trạm gạo tự động", emotion: "Hào hứng", marketingTask: "Mua 2 túi giảm 10%, giao miễn phí nội thành.", order: 3 },
-    { id: 29, campaignId: 6, stage: "Dùng", touchpoint: "Túi gạo 5kg có mã QR truy xuất", emotion: "Hài lòng", marketingTask: "Gợi ý thực đơn cơm nhà qua email và Zalo OA.", order: 4 },
+    { id: 29, campaignId: 6, stage: "Dùng", touchpoint: "Túi gạo 5kg có mã QR truy xuất", emotion: "Hài lòng", marketingTask: "Gợi ý thực đơn cơm nhà qua thư điện tử và Zalo OA.", order: 4 },
     { id: 30, campaignId: 6, stage: "Trung thành", touchpoint: "Chương trình khách hàng thân thiết Hương Việt", emotion: "Trung thành", marketingTask: "Mã giảm giá định kỳ, mời tham quan cánh đồng.", order: 5 },
 
-    { id: 31, campaignId: 7, stage: "Nhận biết", touchpoint: "Fanpage CLB học tập của trường", emotion: "Tò mò", marketingTask: "Bài giới thiệu sổ tay Nota mùa tựu trường.", order: 1 },
-    { id: 32, campaignId: 7, stage: "Cân nhắc", touchpoint: "Gian hàng thử sổ tại thư viện trường", emotion: "Phân vân", marketingTask: "Cho viết thử giấy, phát voucher 10% tại chỗ.", order: 2 },
-    { id: 33, campaignId: 7, stage: "Mua", touchpoint: "Fanpage và Shopee dịp đầu học kỳ", emotion: "Hào hứng", marketingTask: "Combo đầu năm kèm sticker, freeship đơn từ 2 cuốn.", order: 3 },
+    { id: 31, campaignId: 7, stage: "Nhận biết", touchpoint: "Trang Facebook CLB học tập của trường", emotion: "Tò mò", marketingTask: "Bài giới thiệu sổ tay Nota mùa tựu trường.", order: 1 },
+    { id: 32, campaignId: 7, stage: "Cân nhắc", touchpoint: "Gian hàng thử sổ tại thư viện trường", emotion: "Phân vân", marketingTask: "Cho viết thử giấy, phát mã giảm giá 10% tại chỗ.", order: 2 },
+    { id: 33, campaignId: 7, stage: "Mua", touchpoint: "Trang Facebook và Shopee dịp đầu học kỳ", emotion: "Hào hứng", marketingTask: "Gói kết hợp đầu năm kèm nhãn dán, giao hàng miễn phí đơn từ 2 cuốn.", order: 3 },
     { id: 34, campaignId: 7, stage: "Dùng", touchpoint: "Lịch học tuần và trang mục tiêu trong sổ", emotion: "Hài lòng", marketingTask: "Gợi ý ghi chép theo phương pháp pomodoro qua email.", order: 4 },
-    { id: 35, campaignId: 7, stage: "Trung thành", touchpoint: "Nhóm “Nghiện ghi chép Nota”", emotion: "Trung thành", marketingTask: "Ưu đãi đặt trước bộ sổ mới, bình chọn mẫu sticker cộng đồng.", order: 5 },
+    { id: 35, campaignId: 7, stage: "Trung thành", touchpoint: "Nhóm “Nghiện ghi chép Nota”", emotion: "Trung thành", marketingTask: "Ưu đãi đặt trước bộ sổ mới, bình chọn nhãn dán cộng đồng.", order: 5 },
 
-    { id: 36, campaignId: 8, stage: "Nhận biết", touchpoint: "Video TikTok “Bữa ăn của boss”", emotion: "Tò mò", marketingTask: "Hợp tác pet-flipper review độ ngon của mèo thật.", order: 1 },
-    { id: 37, campaignId: 8, stage: "Cân nhắc", touchpoint: "Bài phân tích thành phần trên fanpage", emotion: "Phân vân", marketingTask: "Bảng so sánh đạm/ngũ cốc với thức ăn phổ thông, hỏi đáp bác sĩ thú y.", order: 2 },
-    { id: 38, campaignId: 8, stage: "Mua", touchpoint: "Website đăng ký gói định kỳ", emotion: "Hào hứng", marketingTask: "Hộp dùng thử 500g giá 1k, hủy gói bất kỳ lúc nào.", order: 3 },
+    { id: 36, campaignId: 8, stage: "Nhận biết", touchpoint: "Video TikTok “Bữa ăn của boss”", emotion: "Tò mò", marketingTask: "Hợp tác pet-flipper đánh giá độ ngon của mèo thật.", order: 1 },
+    { id: 37, campaignId: 8, stage: "Cân nhắc", touchpoint: "Bài phân tích thành phần trên trang Facebook", emotion: "Phân vân", marketingTask: "Bảng so sánh đạm/ngũ cốc với thức ăn phổ thông, hỏi đáp bác sĩ thú y.", order: 2 },
+    { id: 38, campaignId: 8, stage: "Mua", touchpoint: "Trang web đăng ký gói định kỳ", emotion: "Hào hứng", marketingTask: "Hộp dùng thử 500g giá 1k, hủy gói bất kỳ lúc nào.", order: 3 },
     { id: 39, campaignId: 8, stage: "Dùng", touchpoint: "Hộp giao kèm lịch ăn và phiếu cân nặng", emotion: "Hài lòng", marketingTask: "Nhắc lịch giao đúng ngày, gợi ý điều chỉnh khẩu phần.", order: 4 },
     { id: 40, campaignId: 8, stage: "Trung thành", touchpoint: "Cộng đồng “Sen nuôi boss Mr. Mèo”", emotion: "Trung thành", marketingTask: "Tích điểm đổi bát ăn, ưu tiên vị hạt mới, hội ngoại tuyến hàng quý.", order: 5 },
 
     { id: 41, campaignId: 9, stage: "Nhận biết", touchpoint: "Quảng cáo giờ trưa trên Facebook/Zalo dân văn phòng", emotion: "Tò mò", marketingTask: "Thông điệp “Trưa nhẹ người, chiều nhẹ đầu” kèm ảnh suất ăn thật.", order: 1 },
-    { id: 42, campaignId: 9, stage: "Cân nhắc", touchpoint: "Website hiển thị calo và thực đơn 4 tuần", emotion: "Phân vân", marketingTask: "Bảng dinh dưỡng minh bạch, review khách cũ theo tòa nhà.", order: 2 },
+    { id: 42, campaignId: 9, stage: "Cân nhắc", touchpoint: "Trang web hiển thị calo và thực đơn 4 tuần", emotion: "Phân vân", marketingTask: "Bảng dinh dưỡng minh bạch, đánh giá khách cũ theo tòa nhà.", order: 2 },
     { id: 43, campaignId: 9, stage: "Mua", touchpoint: "Ứng dụng đặt gói tuần", emotion: "Hào hứng", marketingTask: "Bữa đầu 9.000đ, giao đúng giờ nghỉ trưa tại sảnh tòa nhà.", order: 3 },
     { id: 44, campaignId: 9, stage: "Dùng", touchpoint: "Hộp giấy kèm thẻ calo và QR góp ý", emotion: "Hài lòng", marketingTask: "Gửi thực đơn tuần sau trước thứ Bảy, đổi món theo góp ý.", order: 4 },
-    { id: 45, campaignId: 9, stage: "Trung thành", touchpoint: "Gói tháng + câu lạc bộ “Ăn sạch 21 ngày”", emotion: "Trung thành", marketingTask: "Thưởng giới thiệu đồng nghiệp, thử menu theo mùa cho hội viên.", order: 5 },
+    { id: 45, campaignId: 9, stage: "Trung thành", touchpoint: "Gói tháng + câu lạc bộ “Ăn sạch 21 ngày”", emotion: "Trung thành", marketingTask: "Thưởng giới thiệu đồng nghiệp, thử thực đơn theo mùa cho hội viên.", order: 5 },
 
-    { id: 46, campaignId: 10, stage: "Nhận biết", touchpoint: "Đại sứ sinh viên và meme trên TikTok", emotion: "Tò mò", marketingTask: "Chuỗi meme “Ví của Gen Z” kèm mã tải sớm.", order: 1 },
+    { id: 46, campaignId: 10, stage: "Nhận biết", touchpoint: "Đại sứ sinh viên và ảnh chế trên TikTok", emotion: "Tò mò", marketingTask: "Chuỗi ảnh chế “Ví của Thế hệ Z” kèm mã tải sớm.", order: 1 },
     { id: 47, campaignId: 10, stage: "Cân nhắc", touchpoint: "Trang so sánh phí và hoàn tiền với ví khác", emotion: "Phân vân", marketingTask: "Bảng minh bạch phí, mẫu tính năng chia tiền nhóm 30 giây.", order: 2 },
     { id: 48, campaignId: 10, stage: "Mua", touchpoint: "QR PayGo tại căng-tin và ký túc xá", emotion: "Hào hứng", marketingTask: "Nạp lần đầu hoàn 50%, quà giới thiệu 50.000đ cho cả hai.", order: 3 },
     { id: 49, campaignId: 10, stage: "Dùng", touchpoint: "Thông báo hoàn tiền tức thì sau giao dịch", emotion: "Hài lòng", marketingTask: "Gửi “báo cáo chi tiêu tuần” vui, gợi ý hạn mức chi thông minh.", order: 4 },
@@ -611,7 +611,7 @@ export const SEED = {
       campaignId: 2,
       title: "Phân tích 4P chiến dịch Trà sữa Nhà Lá",
       prompt:
-        "Phân tích 4 nhánh P của chiến dịch Trà sữa Nhà Lá và chỉ ra cách phối thức tiếp thị gắn với phân khúc Gen Z sống ảo.",
+        "Phân tích 4 nhánh P của chiến dịch Trà sữa Nhà Lá và chỉ ra cách phối thức tiếp thị gắn với phân khúc Thế hệ Z sống ảo.",
       dueDate: "2026-12-15T17:00:00.000Z",
       maxScore: 10,
       status: "open",
@@ -702,7 +702,7 @@ export const SEED = {
       campaignId: 3,
       title: "Đề xuất phân khúc và định vị cho Giày chạy VeloRun",
       prompt:
-        "Dựa trên bản đồ phân khúc của MarCompass, đề xuất phân khúc phụ (niche) tiềm năng nhất cho VeloRun và viết statement định vị cho phân khúc đó kèm lý do chọn.",
+        "Dựa trên bản đồ phân khúc của MarCompass, đề xuất phân khúc phụ tiềm năng nhất cho VeloRun và viết statement định vị cho phân khúc đó kèm lý do chọn.",
       dueDate: "2027-01-22T17:00:00.000Z",
       maxScore: 10,
       status: "open",
@@ -726,7 +726,7 @@ export const SEED = {
       id: 11,
       topicId: 5,
       campaignId: 6,
-      title: "Lập kế hoạch truyền thông tích hợp (IMC) cho Gạo Hương Việt",
+      title: "Lập kế hoạch truyền thông tích hợp cho Gạo Hương Việt",
       prompt:
         "Đề xuất một chiến dịch IMC 4 tuần cho Gạo thơm Hương Việt với ngân sách giả định 50 triệu đồng: thông điệp chủ đạo, 3 kênh chính, hoạt động từng tuần và cách đo lường.",
       dueDate: "2027-01-30T17:00:00.000Z",
@@ -757,13 +757,13 @@ export const SEED = {
       studentId: 1,
       answers: {
         product:
-          "Ecom bán cà phê hạt rang xay nguyên chất với hai quy cách 250g và 500g, bao bì giấy kraft, có xay sẵn theo phong cách pha. Sản phẩm nhấn mạnh nguồn gốc hạt Việt và sự tiện lợi cho sinh viên tự pha tại nhà.",
+          "Ecom bán cà phê hạt rang xay nguyên chất với hai quy cách 250g và 500g, bao bì giấy nâu, có xay sẵn theo phong cách pha. Sản phẩm nhấn mạnh nguồn gốc hạt Việt và sự tiện lợi cho sinh viên tự pha tại nhà.",
         price:
-          "Giá 85.000đ/250g và 160.000đ/500g, combo 2 túi 250g 150.000đ, sinh viên giảm 10%. Đây là mức giá dễ tiếp cận với sinh viên, combo và ưu đãi giúp tăng giá trị đơn hàng.",
+          "Giá 85.000đ/250g và 160.000đ/500g, gói kết hợp 2 túi 250g 150.000đ, sinh viên giảm 10%. Đây là mức giá dễ tiếp cận với sinh viên, gói kết hợp và ưu đãi giúp tăng giá trị đơn hàng.",
         place:
-          "Cửa hàng trong khuôn viên trường giúp sinh viên tiếp cận trực tiếp, kết hợp kênh trực tuyến (website, Shopee, Facebook/Zalo) và 3 quán cà phê trong khu vực để phủ rộng điểm bán.",
+          "Cửa hàng trong khuôn viên trường giúp sinh viên tiếp cận trực tiếp, kết hợp kênh trực tuyến (trang web, Shopee, Facebook/Zalo) và 3 quán cà phê trong khu vực để phủ rộng điểm bán.",
         promotion:
-          "Chiến dịch “Một ly tỉnh táo” dùng voucher lần mua đầu, quà khi review fanpage và quảng cáo nhắm mục tiêu sinh viên trên Facebook/TikTok — đúng kênh khách hàng mục tiêu hay dùng."
+          "Chiến dịch “Một ly tỉnh táo” dùng mã giảm giá lần mua đầu, quà khi đánh giá trang Facebook và quảng cáo nhắm mục tiêu sinh viên trên Facebook/TikTok — đúng kênh khách hàng mục tiêu hay dùng."
       },
       submittedAt: "2026-12-04T09:20:00.000Z",
       status: "graded",
@@ -780,13 +780,13 @@ export const SEED = {
       studentId: 1,
       answers: {
         product:
-          "Nhà Lá bán trà sữa tươi ủ lạnh các vị trà lài, matcha, trà đào kèm topping và ly giấy thân thiện môi trường. Sản phẩm vừa ngon miệng vừa có câu chuyện sống xanh để Gen Z chia sẻ.",
+          "Nhà Lá bán trà sữa tươi ủ lạnh các vị trà lài, bột trà xanh, trà đào kèm món ăn thêm và ly giấy thân thiện môi trường. Sản phẩm vừa ngon miệng vừa có câu chuyện sống xanh để Thế hệ Z chia sẻ.",
         price:
-          "Giá 35.000–55.000đ/ly, combo 2 ly 90.000đ, thẻ tích điểm mua 5 tặng 1. Giá phù hợp với túi tiền học sinh, sinh viên và khuyến khích mua nhóm.",
+          "Giá 35.000–55.000đ/ly, gói kết hợp 2 ly 90.000đ, thẻ tích điểm mua 5 tặng 1. Giá phù hợp với túi tiền học sinh, sinh viên và khuyến khích mua nhóm.",
         place:
-          "Hai cửa hàng gần trường đại học, đặt qua GrabFood/ShopeeFood và fanpage nhận đơn theo nhóm — thuận tiện cho đơn hàng giờ trưa.",
+          "Hai cửa hàng gần trường đại học, đặt qua GrabFood/ShopeeFood và trang Facebook nhận đơn theo nhóm — thuận tiện cho đơn hàng giờ trưa.",
         promotion:
-          "Minigame đoán vị trà trên TikTok, mã giảm 20% đơn đầu và hợp tác KOL học đường để tăng độ nhận biết trong giới trẻ."
+          "Trò chơi tương tác đoán vị trà trên TikTok, mã giảm 20% đơn đầu và hợp tác người có sức ảnh hưởng trong trường học để tăng độ nhận biết trong giới trẻ."
       },
       submittedAt: "2026-12-12T14:05:00.000Z",
       status: "graded",
@@ -807,9 +807,9 @@ export const SEED = {
         price:
           "Giá 1.290.000đ/đôi, ưu đãi 999.000đ cho 100 đơn đầu và trả góp 0%. Mức giá tầm trung giúp người tập chạy phong trào dễ tiếp cận.",
         place:
-          "Bán trực tuyến trên website và sàn thương mại điện tử, kết hợp phòng thử giày tại cửa hàng và hoạt động chạy thử miễn phí ở công viên cuối tuần.",
+          "Bán trực tuyến trên trang web và sàn thương mại điện tử, kết hợp phòng thử giày tại cửa hàng và hoạt động chạy thử miễn phí ở công viên cuối tuần.",
         promotion:
-          "Thử thách “Chạy 30 ngày đổi dáng”, tài trợ giải chạy sinh viên và video review của reviewer chạy bộ giúp xây dựng niềm tin và tạo cộng đồng."
+          "Thử thách “Chạy 30 ngày đổi dáng”, tài trợ giải chạy sinh viên và video của người đánh giá sản phẩm chạy bộ giúp xây dựng niềm tin và tạo cộng đồng."
       },
       submittedAt: "2026-12-18T21:10:00.000Z",
       status: "pending",
@@ -829,7 +829,7 @@ export const SEED = {
         price:
           "Gạo ST25 160.000đ/5kg, gạo lứt 130.000đ/5kg, mua 2 túi giảm 10% và miễn phí giao hàng nội thành.",
         place:
-          "Phân phối qua kênh trực tuyến, siêu thị mini, đại lý thực phẩm sạch và trạm gạo tự động tại chung cư.",
+          "Phân phối qua kênh trực tuyến, siêu thị thu nhỏ, đại lý thực phẩm sạch và trạm gạo tự động tại chung cư.",
         promotion:
           "Chiến dịch “Bữa cơm nhà Việt” quảng cáo trên hội nhóm gia đình và gửi mã giảm giá cho lần mua đầu."
       },
@@ -848,13 +848,13 @@ export const SEED = {
       studentId: 2,
       answers: {
         product:
-          "Ecom cung cấp cà phê hạt rang xay đóng túi giấy kraft 250g/500g, xay sẵn theo phong cách pha. Sản phẩm phù hợp sinh viên thích tự pha cà phê tại phòng trọ.",
+          "Ecom cung cấp cà phê hạt rang xay đóng túi giấy nâu 250g/500g, xay sẵn theo phong cách pha. Sản phẩm phù hợp sinh viên thích tự pha cà phê tại phòng trọ.",
         price:
-          "Giá 85.000đ/250g, 160.000đ/500g, combo 2 túi 250g 150.000đ, sinh viên giảm 10%. Chính sách giá linh hoạt theo quy cách và đối tượng.",
+          "Giá 85.000đ/250g, 160.000đ/500g, gói kết hợp 2 túi 250g 150.000đ, sinh viên giảm 10%. Chính sách giá linh hoạt theo quy cách và đối tượng.",
         place:
-          "Cửa hàng trong trường, website, Shopee, Facebook/Zalo và hợp tác quán cà phê trong khu vực tạo mạng lưới điểm bán đa dạng.",
+          "Cửa hàng trong trường, trang web, Shopee, Facebook/Zalo và hợp tác quán cà phê trong khu vực tạo mạng lưới điểm bán đa dạng.",
         promotion:
-          "Voucher lần mua đầu, quà khi review fanpage, quảng cáo nhắm mục tiêu trên Facebook/TikTok với thông điệp “Một ly tỉnh táo”."
+          "Mã giảm giá lần mua đầu, quà khi đánh giá trang Facebook, quảng cáo nhắm mục tiêu trên Facebook/TikTok với thông điệp “Một ly tỉnh táo”."
       },
       submittedAt: "2026-12-04T15:00:00.000Z",
       status: "graded",

@@ -271,7 +271,7 @@ function render(db) {
             .join("")}
         </ul>
         <p class="mc-mini-empty mc-mt-2">
-          Nguồn dữ liệu: <code>marcompass_db_v1</code> (localStorage) · ${db.courses.length} học phần · ${db.topics.length} chủ đề · ${db.journeys.length} điểm chạm hành trình
+          Nguồn dữ liệu: <code>marcompass_db_v1</code> trong bộ nhớ trình duyệt · ${db.courses.length} học phần · ${db.topics.length} chủ đề · ${db.journeys.length} điểm chạm hành trình
         </p>
       </section>
     </div>

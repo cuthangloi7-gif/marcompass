@@ -73,7 +73,7 @@ function answerViewsMarkup(answers) {
     const g = P_GUIDES[key];
     const text = String(answers?.[key] || "").trim();
     return `<div class="mc-answer-view mc-p-${key}">
-      <div class="mc-answer-view-head">${g.icon} ${g.name} <small>${g.en}</small></div>
+      <div class="mc-answer-view-head">${g.icon} ${g.name}</div>
       <p>${text ? escapeHtml(text) : "—"}</p>
     </div>`;
   }).join("");
@@ -89,7 +89,7 @@ function formMarkup(ex, draft, isResubmit) {
     return `<div class="mc-answer-block mc-p-${key}">
       <div class="mc-answer-head">
         <span class="mc-answer-icon" aria-hidden="true">${g.icon}</span>
-        <h3 class="mc-answer-name">${g.name}<small>${g.en}</small></h3>
+        <h3 class="mc-answer-name">${g.name}</h3>
       </div>
       <p class="mc-answer-hint">${escapeHtml(hint)}</p>
       <textarea id="ans-${key}" class="form-control mc-textarea" data-answer="${key}" placeholder="${escapeHtml(g.placeholder)}" aria-describedby="ans-${key}-err ans-${key}-count">${escapeHtml(value)}</textarea>
@@ -149,7 +149,7 @@ function referenceMarkup(ex) {
         const g = P_GUIDES[key];
         const text = String(mix[key] || "").trim();
         return `<div class="mc-answer-view mc-p-${key}">
-          <div class="mc-answer-view-head">${g.icon} ${g.name} <small>${g.en}</small></div>
+          <div class="mc-answer-view-head">${g.icon} ${g.name}</div>
           <p>${text ? escapeHtml(text) : "Tình huống chưa cập nhật nhánh này."}</p>
         </div>`;
       }).join("")

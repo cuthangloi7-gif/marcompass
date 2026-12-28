@@ -2,7 +2,7 @@ export const P_GUIDES = {
   product: {
     key: "product",
     name: "Sản phẩm",
-    en: "Product",
+    en: "",
     icon: "📦",
     theme: "primary",
     desc: "Những gì doanh nghiệp cung cấp cho khách hàng: chất lượng, bao bì, danh mục, dịch vụ đi kèm. Đây là câu trả lời cho câu hỏi “khách hàng mua gì để thỏa mãn nhu cầu?”.",
@@ -16,21 +16,21 @@ export const P_GUIDES = {
   price: {
     key: "price",
     name: "Giá",
-    en: "Price",
+    en: "",
     icon: "💰",
     theme: "success",
-    desc: "Số tiền khách hàng trả và cách doanh nghiệp định giá: chiến lược giá, ưu đãi, combo, chính sách thanh toán. Giá cần cân bằng giữa giá trị cảm nhận và khả năng chi trả của phân khúc.",
+    desc: "Số tiền khách hàng trả và cách doanh nghiệp định giá: chiến lược giá, ưu đãi, gói kết hợp, chính sách thanh toán. Giá cần cân bằng giữa giá trị cảm nhận và khả năng chi trả của phân khúc.",
     prompts: [
       "Mức giá cụ thể là bao nhiêu?",
       "Đang dùng chiến lược giá nào (thâm nhập, theo phân khúc, hớt váng…)?",
-      "Có ưu đãi, combo hay hỗ trợ thanh toán nào?"
+      "Có ưu đãi, gói kết hợp hay hỗ trợ thanh toán nào?"
     ],
-    placeholder: "Mô tả mức giá, chiến lược giá, ưu đãi, combo, chính sách thanh toán…"
+    placeholder: "Mô tả mức giá, chiến lược giá, ưu đãi, gói kết hợp, chính sách thanh toán…"
   },
   place: {
     key: "place",
     name: "Phân phối",
-    en: "Place",
+    en: "",
     icon: "🚚",
     theme: "warning",
     desc: "Cách sản phẩm đến tay khách hàng: kênh bán (trực tuyến, cửa hàng, đại lý), vận chuyển và điểm tiếp cận. Kênh phân phối phải thuận tiện với thói quen mua của phân khúc mục tiêu.",
@@ -44,7 +44,7 @@ export const P_GUIDES = {
   promotion: {
     key: "promotion",
     name: "Truyền thông",
-    en: "Promotion",
+    en: "",
     icon: "📣",
     theme: "danger",
     desc: "Cách doanh nghiệp thông báo và thuyết phục khách hàng: quảng cáo, quan hệ công chúng, khuyến mãi, bán hàng cá nhân, mạng xã hội. Cần nêu rõ thông điệp và kênh truyền thông phù hợp.",
