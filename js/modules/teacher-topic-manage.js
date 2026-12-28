@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
   UI.initLayout(
     "topic",
     "Quản lý lý thuyết",
-    "Soạn chương, chủ đề bài giảng và ví dụ Marketing minh họa"
+    "Soạn chương, chủ đề bài giảng và ví dụ Tiếp thị minh họa"
   );
 
   document.getElementById("addTopicBtn").addEventListener("click", () => openTopicForm(null));

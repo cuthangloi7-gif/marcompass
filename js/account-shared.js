@@ -69,7 +69,7 @@ function themeCss() {
   --mc-primary: ${accent.primary};
   --mc-primary-strong: ${accent.strong};
   --mc-primary-soft: ${accent.soft};
-  --mc-gradient: ${accent.gradient};
+  --mc-dải màu: ${accent.gradient};
 }
 :root[data-mc-accent="${prefs.accent}"] .mc-btn-primary:hover {
   box-shadow: 0 14px 30px -10px ${accent.primary}c4;
@@ -78,8 +78,8 @@ function themeCss() {
 :root[data-mc-motion="reduced"] *::before,
 :root[data-mc-motion="reduced"] *::after {
   transition-duration: 0.01ms !important;
-  animation-duration: 0.01ms !important;
-  animation-iteration-count: 1 !important;
+  hiệu ứng-duration: 0.01ms !important;
+  hiệu ứng-iteration-count: 1 !important;
   scroll-behavior: auto !important;
 }
 :root[data-mc-theme="dark"] body { background: var(--mc-bg); color: var(--mc-ink); }
@@ -109,7 +109,7 @@ function themeCss() {
 :root[data-mc-theme="dark"] .mc-table thead { background: var(--mc-surface); border-color: var(--mc-line); color: var(--mc-ink); }
 :root[data-mc-theme="dark"] .mc-section-alt { background: var(--mc-surface-soft); }
 :root[data-mc-theme="dark"] .mc-page-head {
-  background: linear-gradient(135deg, #16203a 0%, #1b1730 55%, #2a1524 100%);
+  background: linear-dải màu(135deg, #16203a 0%, #1b1730 55%, #2a1524 100%);
   border-color: var(--mc-line);
 }
 :root[data-mc-theme="dark"] .mc-page-head .mc-muted,
@@ -268,7 +268,7 @@ export async function buildNotifications(user) {
   if (user.role === "admin") {
     const awaiting = campaigns.filter((c) => !c.isPublic);
     if (awaiting.length) {
-      push("awaiting-approval", "🔍", `${awaiting.length} case study chờ duyệt`, "Vào kho case study để duyệt công khai hoặc trả lại giảng viên.", "warning", pageUrl("admin-config.html"), awaiting[0].updatedAt);
+      push("awaiting-approval", "🔍", `${awaiting.length} tình huống chờ duyệt`, "Vào kho tình huống để duyệt công khai hoặc trả lại giảng viên.", "warning", pageUrl("admin-config.html"), awaiting[0].updatedAt);
     }
     const locked = users.filter((u) => u.status === "locked");
     if (locked.length) {

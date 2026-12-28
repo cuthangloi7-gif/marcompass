@@ -92,7 +92,7 @@ renderStorage();
 const A11Y = [
   ["Mọi màn hình có <code>&lt;h1&gt;</code> duy nhất, không nhảy cấp tiêu đề", true],
   ["Hộp thoại đóng được bằng <kbd>Esc</kbd>, nút đóng có <code>aria-label</code>", true],
-  ["Chip lọc và tab điều hướng thao tác được bằng bàn phím", true],
+  ["Nhãn lọc và tab điều hướng thao tác được bằng bàn phím", true],
   ["Bảng dài cuộn ngang trong wrapper, không làm tràn trang ở 390px", true],
   ["Chuông thông báo cập nhật số chưa đọc qua <code>aria-live</code>", true],
   ["Màu chữ trên nền thẻ đạt tỉ lệ tương phản 4.5:1 ở cả hai chế độ", false]

@@ -47,7 +47,7 @@ function buildKpis(db) {
     {
       icon: "📚",
       tone: "info",
-      label: "Case study trong kho",
+      label: "Tình huống trong kho",
       value: db.campaigns.length,
       note: `${publicCases.length} đã công khai · ${db.campaigns.length - publicCases.length} chờ duyệt`
     },
@@ -97,7 +97,7 @@ function recentActivity(db) {
     events.push({
       at: c.updatedAt || c.createdAt,
       icon: "📚",
-      text: `Case study “${c.name}” được ${c.isPublic ? "công khai" : "lưu nội bộ"}`,
+      text: `Tình huống “${c.name}” được ${c.isPublic ? "công khai" : "lưu nội bộ"}`,
       meta: CAMPAIGN_STATUS[c.status] ? CAMPAIGN_STATUS[c.status].label : c.status
     });
   });
@@ -227,7 +227,7 @@ function render(db) {
 
   const integrity = [
     { label: "Chiến dịch thiếu phân khúc", value: db.campaigns.filter((c) => !c.segmentId || !db.segments.some((s) => s.id === c.segmentId)).length },
-    { label: "Chiến dịch thiếu Marketing Mix", value: db.campaigns.filter((c) => !db.mktMixes.some((m) => m.campaignId === c.id)).length },
+    { label: "Chiến dịch thiếu Hỗn hợp tiếp thị", value: db.campaigns.filter((c) => !db.mktMixes.some((m) => m.campaignId === c.id)).length },
     { label: "Bài nộp mồ côi (không có bài tập)", value: db.submissions.filter((s) => !db.exercises.some((e) => e.id === s.exerciseId)).length },
     { label: "Bài tập mồ côi (không có chủ đề)", value: db.exercises.filter((e) => !db.topics.some((t) => t.id === e.topicId)).length },
     { label: "Tài khoản bị khoá", value: db.users.filter((u) => u.status === "locked").length }
@@ -247,7 +247,7 @@ function render(db) {
             <h2 class="mc-panel-title" id="panelQueueTitle">Hàng đợi cần xử lý</h2>
             <p class="mc-panel-sub">${queue.length} mục đang chờ quản trị viên hoặc giảng viên</p>
           </div>
-          <a class="mc-link-more" href="${pageUrl("admin-config.html")}">Tới kho case study →</a>
+          <a class="mc-link-more" href="${pageUrl("admin-config.html")}">Tới kho tình huống →</a>
         </div>
         ${queueHtml}
       </section>
@@ -290,7 +290,7 @@ function render(db) {
       <section class="mc-panel" aria-labelledby="panelStatusTitle">
         <div class="mc-panel-head">
           <div>
-            <h2 class="mc-panel-title" id="panelStatusTitle">Case study theo trạng thái</h2>
+            <h2 class="mc-panel-title" id="panelStatusTitle">Tình huống theo trạng thái</h2>
             <p class="mc-panel-sub">Vòng đời bản nháp → đang chạy → hoàn thành</p>
           </div>
         </div>
@@ -312,10 +312,10 @@ function render(db) {
       <section class="mc-panel" aria-labelledby="panelIndustryTitle">
         <div class="mc-panel-head">
           <div>
-            <h2 class="mc-panel-title" id="panelIndustryTitle">Phân bổ kho case study theo ngành</h2>
+            <h2 class="mc-panel-title" id="panelIndustryTitle">Phân bổ kho tình huống theo ngành</h2>
             <p class="mc-panel-sub">Giúp cân bằng nội dung giảng dạy giữa các lĩnh vực</p>
           </div>
-          <a class="mc-link-more" href="${pageUrl("admin-config.html")}">Thêm case study →</a>
+          <a class="mc-link-more" href="${pageUrl("admin-config.html")}">Thêm tình huống →</a>
         </div>
         ${industryRows.length ? barChart(industryRows) : '<div class="mc-inline-empty">Chưa có dữ liệu ngành.</div>'}
       </section>
@@ -343,7 +343,7 @@ function render(db) {
   }
 
   if (sub) {
-    sub.textContent = `${db.users.length} người dùng · ${db.campaigns.length} case study · ${queue.length} việc đang chờ`;
+    sub.textContent = `${db.users.length} người dùng · ${db.campaigns.length} tình huống · ${queue.length} việc đang chờ`;
   }
 }
 

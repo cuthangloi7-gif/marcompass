@@ -159,7 +159,7 @@ export async function login(email, password) {
   const db = loadDb();
   const user = db.users.find((item) => String(item.email).toLowerCase() === cleanEmail);
   if (!user || user.password !== password) {
-    throw new Error("Email hoặc mật khẩu không đúng. Hãy thử lại hoặc dùng tài khoản demo.");
+    throw new Error("Email hoặc mật khẩu không đúng. Hãy thử lại hoặc dùng tài khoản mẫu.");
   }
   writeSession({ userId: user.id, loggedInAt: new Date().toISOString() });
   return structuredClone(user);
@@ -169,7 +169,7 @@ export async function loginAs(userId) {
   await randomLatency();
   const db = loadDb();
   const user = db.users.find((item) => item.id === toId(userId));
-  if (!user) throw new Error("Tài khoản demo không tồn tại.");
+  if (!user) throw new Error("Tài khoản mẫu không tồn tại.");
   writeSession({ userId: user.id, loggedInAt: new Date().toISOString() });
   return structuredClone(user);
 }

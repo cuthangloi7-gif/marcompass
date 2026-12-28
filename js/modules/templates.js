@@ -34,9 +34,9 @@ function save(key, value) {
 }
 
 const TOOLS = [
-  { key: "canvas", label: "4P Canvas", emoji: "🧭" },
+  { key: "canvas", label: "Khung kế hoạch 4P", emoji: "🧭" },
   { key: "budget", label: "Chia ngân sách", emoji: "💰" },
-  { key: "checklist", label: "Checklist ra mắt", emoji: "✅" }
+  { key: "checklist", label: "Danh sách kiểm tra ra mắt", emoji: "✅" }
 ];
 
 const BUDGET_CHANNELS = [
@@ -93,16 +93,16 @@ function renderShell() {
 /* ---------- 4P Canvas ---------- */
 const CANVAS_FIELDS = [
   ["goal", "🎯 Mục tiêu chiến dịch", "Ví dụ: 400 đơn đầu trong 8 tuần, CAC ≤ 60.000đ"],
-  ["product", "📦 Product — bán gì, khác gì?", "Lợi ích cốt lõi, danh mục, bao bì, điểm khác biệt"],
-  ["price", "💰 Price — bao nhiêu, vì sao?", "Mức giá, chiến lược, ưu đãi, cơ sở định giá"],
-  ["place", "🚚 Place — bán ở đâu?", "Kênh, điểm bán, độ phủ, logistics"],
-  ["promotion", "📣 Promotion — nói gì, ở đâu?", "Thông điệp chủ đạo, kênh, hoạt động theo giai đoạn"],
+  ["product", "📦 Sản phẩm — bán gì, khác gì?", "Lợi ích cốt lõi, danh mục, bao bì, điểm khác biệt"],
+  ["price", "💰 Giá — bao nhiêu, vì sao?", "Mức giá, chiến lược, ưu đãi, cơ sở định giá"],
+  ["place", "🚚 Phân phối — bán ở đâu?", "Kênh, điểm bán, độ phủ, logistics"],
+  ["promotion", "📣 Truyền thông — nói gì, ở đâu?", "Thông điệp chủ đạo, kênh, hoạt động theo giai đoạn"],
   ["risk", "⚠️ Rủi ro & cách hóa giải", "Điều gì có thể hỏng? Plan B là gì?"]
 ];
 
 function renderCanvas(body) {
   body.innerHTML = `<div class="mc-tpl-card mc-card">
-    <h2 class="mc-quiz-title">🧭 4P Canvas</h2>
+    <h2 class="mc-quiz-title">🧭 Khung kế hoạch 4P (Canvas)</h2>
     <p class="mc-quiz-sub">Ô điền lập kế hoạch phối thức 4P cho một chiến dịch bất kỳ. Nội dung tự lưu vào trình duyệt của bạn.</p>
     ${CANVAS_FIELDS.map(
       ([key, label, ph]) => `<label class="mc-tpl-label" for="cv-${key}">${escapeHtml(label)}
@@ -111,7 +111,7 @@ function renderCanvas(body) {
     ).join("")}
     <div class="mc-tpl-actions">
       <button type="button" class="mc-btn mc-btn-primary" id="cvSave">💾 Lưu nháp</button>
-      <button type="button" class="mc-btn mc-btn-outline" id="cvExport">⬇️ Xuất file .txt</button>
+      <button type="button" class="mc-btn mc-btn-outline" id="cvExport">⬇️ Xuất tệp .txt</button>
       <button type="button" class="mc-btn mc-btn-outline" id="cvClear">🗑️ Xóa hết</button>
     </div>
   </div>`;
@@ -123,13 +123,13 @@ function renderCanvas(body) {
   );
   document.getElementById("cvSave").addEventListener("click", () => {
     save(LS.canvas, state.canvas);
-    showToast("Đã lưu 4P Canvas vào trình duyệt.", "success");
+    showToast("Đã lưu khung kế hoạch 4P vào trình duyệt.", "success");
   });
   document.getElementById("cvClear").addEventListener("click", () => {
     state.canvas = { goal: "", product: "", price: "", place: "", promotion: "", risk: "" };
     save(LS.canvas, state.canvas);
     renderShell();
-    showToast("Đã xóa nội dung canvas.", "warning");
+    showToast("Đã xóa nội dung khung kế hoạch.", "warning");
   });
   document.getElementById("cvExport").addEventListener("click", () => {
     const text = CANVAS_FIELDS.map(([k, l]) => `${l}\n${state.canvas[k] || "—"}`).join("\n\n");
@@ -203,8 +203,8 @@ function renderChecklist(body) {
   const all = CHECKLIST.reduce((s, g) => s + g.items.length, 0);
   const pct = Math.round((done / all) * 100);
   body.innerHTML = `<div class="mc-tpl-card mc-card">
-    <h2 class="mc-quiz-title">✅ Checklist ra mắt chiến dịch</h2>
-    <div class="mc-quiz-bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ checklist">
+    <h2 class="mc-quiz-title">✅ Danh sách kiểm tra ra mắt chiến dịch</h2>
+    <div class="mc-quiz-bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ danh sách kiểm tra">
       <span style="width:${pct}%"></span>
     </div>
     <p class="mc-quiz-sub">Hoàn thành ${done}/${all} việc (${pct}%) — tiến trình tự lưu trên trình duyệt.</p>

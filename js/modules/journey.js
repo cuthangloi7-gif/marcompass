@@ -101,7 +101,7 @@ function renderAll() {
     content.innerHTML = `<div class="mc-state">
       <div class="mc-state-icon" aria-hidden="true">🗺️</div>
       <h3>Chưa có chiến dịch nào để vẽ hành trình</h3>
-      <p>Hãy quay lại trang chủ hoặc nhờ giảng viên công bố case study trước khi xây dựng bản đồ hành trình.</p>
+      <p>Hãy quay lại trang chủ hoặc nhờ giảng viên công bố tình huống trước khi xây dựng bản đồ hành trình.</p>
       <div class="mc-state-actions"><a class="mc-btn mc-btn-primary" href="${pageUrl("index.html")}">Về trang chủ</a></div>
     </div>`;
     return;
@@ -132,11 +132,11 @@ function renderAll() {
         <span>·</span>
         <span><b>${emotionCount}</b> loại cảm xúc</span>
       </div>
-      <a class="mc-btn mc-btn-soft mc-btn-sm" href="${pageUrl("student-campaign-sim.html")}?campaign=${c.id}">← Studio 4P</a>
+      <a class="mc-btn mc-btn-soft mc-btn-sm" href="${pageUrl("student-campaign-sim.html")}?campaign=${c.id}">← Xưởng 4P</a>
     </div>
     ${c.createdBy !== user.id ? `<div class="mc-notice mc-notice-info mc-mb-3">
       <span class="mc-notice-icon" aria-hidden="true">ℹ️</span>
-      <div class="mc-notice-body"><p><strong>Case study của giảng viên.</strong> Bạn có thể thêm, sửa, xoá điểm chạm để luyện tập; thay đổi chỉ lưu trên trình duyệt của bạn.</p></div>
+      <div class="mc-notice-body"><p><strong>Tình huống của giảng viên.</strong> Bạn có thể thêm, sửa, xoá điểm chạm để luyện tập; thay đổi chỉ lưu trên trình duyệt của bạn.</p></div>
     </div>` : ""}
     <div class="mc-journey-board" id="journeyBoard">
       ${STAGES.map((s, idx) => stageMarkup(s, idx, listTouches)).join("")}
@@ -219,10 +219,10 @@ function validateTouchForm() {
 
   const task = tTask.value.trim();
   if (!task) {
-    setFieldError(tTask, errTask, "Vui lòng nhập nhiệm vụ marketing.");
+    setFieldError(tTask, errTask, "Vui lòng nhập nhiệm vụ tiếp thị.");
     ok = false;
   } else if (task.length < 5) {
-    setFieldError(tTask, errTask, "Nhiệm vụ marketing cần tối thiểu 5 ký tự.");
+    setFieldError(tTask, errTask, "Nhiệm vụ tiếp thị cần tối thiểu 5 ký tự.");
     ok = false;
   }
 
@@ -363,7 +363,7 @@ function renderFatalError() {
   content.innerHTML = `<div class="mc-state">
     <div class="mc-state-icon" aria-hidden="true">📡</div>
     <h3>Chưa tải được dữ liệu hành trình</h3>
-    <p>Không thể đọc dữ liệu Customer Journey lúc này. Hãy thử lại sau ít giây.</p>
+    <p>Không thể đọc dữ liệu Hành trình khách hàng lúc này. Hãy thử lại sau ít giây.</p>
     <div class="mc-state-actions"><button type="button" class="mc-btn mc-btn-primary" data-retry>Thử lại</button></div>
   </div>`;
   const btn = content.querySelector("[data-retry]");

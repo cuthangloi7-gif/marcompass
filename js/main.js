@@ -88,16 +88,16 @@ export function debounce(fn, delay = 250) {
 
 const NAV_VISITOR = [
   { id: "home", label: "Trang chủ", href: pageUrl("index.html") },
-  { id: "gallery", label: "Case study", href: pageUrl("visitor-campaign-gallery.html") },
+  { id: "gallery", label: "Tình huống", href: pageUrl("visitor-campaign-gallery.html") },
   { id: "preview", label: "Mô phỏng 4P", href: pageUrl("visitor-sim-preview.html") },
   { id: "glossary", label: "Từ điển", href: pageUrl("glossary.html") },
   { id: "templates", label: "Mẫu & công cụ", href: pageUrl("templates.html") }
 ];
 
 const NAV_STUDENT = [
-  { id: "dashboard", label: "Dashboard", href: pageUrl("student-dashboard.html") },
-  { id: "sim", label: "Studio 4P", href: pageUrl("student-campaign-sim.html") },
-  { id: "journey", label: "Journey", href: pageUrl("student-journey.html") },
+  { id: "dashboard", label: "Bảng điều khiển", href: pageUrl("student-dashboard.html") },
+  { id: "sim", label: "Xưởng 4P", href: pageUrl("student-campaign-sim.html") },
+  { id: "journey", label: "Hành trình", href: pageUrl("student-journey.html") },
   { id: "segment", label: "Phân khúc", href: pageUrl("student-segment.html") },
   { id: "exercise", label: "Bài tập", href: pageUrl("student-exercise.html") },
   { id: "quiz", label: "Trắc nghiệm", href: pageUrl("student-quiz.html") },
@@ -106,7 +106,7 @@ const NAV_STUDENT = [
 ];
 
 const NAV_TEACHER = [
-  { id: "teacher-dashboard", label: "Dashboard", href: pageUrl("teacher-dashboard.html") },
+  { id: "teacher-dashboard", label: "Bảng điều khiển", href: pageUrl("teacher-dashboard.html") },
   { id: "teacher-campaign", label: "Chiến dịch 4P", href: pageUrl("teacher-campaign-manage.html") },
   { id: "teacher-topic", label: "Chủ đề", href: pageUrl("teacher-topic-manage.html") },
   { id: "teacher-exercise", label: "Bài tập & chấm", href: pageUrl("teacher-exercise-build.html") },
@@ -114,9 +114,9 @@ const NAV_TEACHER = [
 ];
 
 const NAV_ADMIN = [
-  { id: "admin-dashboard", label: "Dashboard", href: pageUrl("admin-dashboard.html") },
+  { id: "admin-dashboard", label: "Bảng điều khiển", href: pageUrl("admin-dashboard.html") },
   { id: "admin-user", label: "Người dùng", href: pageUrl("admin-user.html") },
-  { id: "admin-config", label: "Case study & cấu hình", href: pageUrl("admin-config.html") }
+  { id: "admin-config", label: "Tình huống & cấu hình", href: pageUrl("admin-config.html") }
 ];
 
 export const ROLE_LABELS = {
@@ -187,7 +187,7 @@ function renderHeader(user, active, isStudentPage) {
     </a>`;
     if (!isStudentPage) {
       const home = pageUrl(ROLE_HOME[user.role] || ROLE_HOME.student);
-      actions += `<a class="mc-btn mc-btn-primary mc-btn-sm" href="${home}">Vào Dashboard</a>`;
+      actions += `<a class="mc-btn mc-btn-primary mc-btn-sm" href="${home}">Vào Bảng điều khiển</a>`;
     }
     actions += `<button type="button" class="mc-btn mc-btn-outline mc-btn-sm" data-mc-logout>${icon("logout", 15)}<span>Đăng xuất</span></button>`;
   } else {
@@ -208,8 +208,8 @@ function renderHeader(user, active, isStudentPage) {
     </div>
     <div class="mc-marquee" aria-hidden="true">
       <div class="mc-marquee-track">
-        <span>📦 PRODUCT</span><span>✦</span><span>💰 PRICE</span><span>✦</span><span>🚚 PLACE</span><span>✦</span><span>📣 PROMOTION</span><span>✦</span><span>🗺️ CUSTOMER JOURNEY</span><span>✦</span><span>🫧 PHÂN KHÚC</span><span>✦</span><span>🧭 CASE STUDY 4P</span><span>✦</span>
-        <span>📦 PRODUCT</span><span>✦</span><span>💰 PRICE</span><span>✦</span><span>🚚 PLACE</span><span>✦</span><span>📣 PROMOTION</span><span>✦</span><span>🗺️ CUSTOMER JOURNEY</span><span>✦</span><span>🫧 PHÂN KHÚC</span><span>✦</span><span>🧭 CASE STUDY 4P</span><span>✦</span>
+        <span>📦 SẢN PHẨM</span><span>✦</span><span>💰 GIÁ</span><span>✦</span><span>🚚 PHÂN PHỐI</span><span>✦</span><span>📣 TRUYỀN THÔNG</span><span>✦</span><span>🗺️ HÀNH TRÌNH KHÁCH HÀNG</span><span>✦</span><span>🫧 PHÂN KHÚC</span><span>✦</span><span>🧭 TÌNH HUỐNG 4P</span><span>✦</span>
+        <span>📦 SẢN PHẨM</span><span>✦</span><span>💰 GIÁ</span><span>✦</span><span>🚚 PHÂN PHỐI</span><span>✦</span><span>📣 TRUYỀN THÔNG</span><span>✦</span><span>🗺️ HÀNH TRÌNH KHÁCH HÀNG</span><span>✦</span><span>🫧 PHÂN KHÚC</span><span>✦</span><span>🧭 TÌNH HUỐNG 4P</span><span>✦</span>
       </div>
     </div>
   </header>`;
@@ -220,15 +220,15 @@ function renderFooter() {
     <div class="container mc-footer-inner">
       <div class="mc-footer-brand">
         ${brandMarkup(pageUrl("index.html"))}
-        <p>Hệ thống hỗ trợ giảng dạy và học tập môn Marketing – Bài tập lớn CSE122, Nhóm 13.</p>
+        <p>Hệ thống hỗ trợ giảng dạy và học tập môn Tiếp thị – Bài tập lớn CSE122, Nhóm 13.</p>
       </div>
       <div class="mc-footer-col">
         <h3>Khám phá</h3>
         <ul>
           <li><a href="${pageUrl("index.html")}">Trang chủ</a></li>
-          <li><a href="${pageUrl("visitor-campaign-gallery.html")}">Case study</a></li>
+          <li><a href="${pageUrl("visitor-campaign-gallery.html")}">Tình huống</a></li>
           <li><a href="${pageUrl("visitor-sim-preview.html")}">Mô phỏng 4P</a></li>
-          <li><a href="${pageUrl("glossary.html")}">Từ điển Marketing</a></li>
+          <li><a href="${pageUrl("glossary.html")}">Từ điển Tiếp thị</a></li>
           <li><a href="${pageUrl("templates.html")}">Mẫu &amp; công cụ</a></li>
         </ul>
       </div>
@@ -245,10 +245,10 @@ function renderFooter() {
       <div class="mc-footer-col">
         <h3>Học tập</h3>
         <ul>
-          <li><a href="${pageUrl("student-dashboard.html")}">Dashboard sinh viên</a></li>
-          <li><a href="${pageUrl("student-campaign-sim.html")}">Studio 4P</a></li>
+          <li><a href="${pageUrl("student-dashboard.html")}">Bảng điều khiển sinh viên</a></li>
+          <li><a href="${pageUrl("student-campaign-sim.html")}">Xưởng 4P</a></li>
           <li><a href="${pageUrl("student-exercise.html")}">Bài tập thực hành</a></li>
-          <li><a href="${pageUrl("student-quiz.html")}">Quiz trắc nghiệm 4P</a></li>
+          <li><a href="${pageUrl("student-quiz.html")}">Trắc nghiệm 4P</a></li>
         </ul>
       </div>
     </div>

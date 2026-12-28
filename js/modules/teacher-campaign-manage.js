@@ -10,8 +10,8 @@ let editingCampaignId = null;
 document.addEventListener("DOMContentLoaded", () => {
   UI.initLayout(
     "campaign",
-    "Quản lý chiến dịch & Case study",
-    "Tạo, sửa, xem cấu trúc 4P và lưu trữ các chiến dịch marketing mẫu"
+    "Quản lý chiến dịch & Tình huống",
+    "Tạo, sửa, xem cấu trúc 4P và lưu trữ các chiến dịch tiếp thị mẫu"
   );
 
   bindEvents();
@@ -107,7 +107,7 @@ function renderTable() {
                   </td>
                   <td>${UI.escapeHtml(c.segment)}</td>
                   <td>${UI.formatMoney(c.budget)}</td>
-                  <td>${c.isCaseStudy ? '<span class="badge badge-info">Case study</span>' : '<span class="badge badge-gray">Mẫu</span>'}</td>
+                  <td>${c.isCaseStudy ? '<span class="badge badge-info">Tình huống</span>' : '<span class="badge badge-gray">Mẫu</span>'}</td>
                   <td>${UI.badgeStatus(c.status)}</td>
                   <td>
                     <div class="actions-group">
@@ -180,19 +180,19 @@ window.viewMix = function (id) {
     <p class="text-muted" style="margin-bottom:14px;"><strong>Mục tiêu:</strong> ${UI.escapeHtml(campaign.objective || "Chưa cập nhật")}</p>
     <div class="mix-grid">
       <div class="mix-box">
-        <h4>Product (Sản phẩm)</h4>
+        <h4>Sản phẩm</h4>
         <div>${UI.escapeHtml(mix ? mix.product : "Chưa nhập")}</div>
       </div>
       <div class="mix-box">
-        <h4>Price (Giá)</h4>
+        <h4>Giá</h4>
         <div>${UI.escapeHtml(mix ? mix.price : "Chưa nhập")}</div>
       </div>
       <div class="mix-box">
-        <h4>Place (Phân phối)</h4>
+        <h4>Phân phối</h4>
         <div>${UI.escapeHtml(mix ? mix.place : "Chưa nhập")}</div>
       </div>
       <div class="mix-box">
-        <h4>Promotion (Truyền thông)</h4>
+        <h4>Truyền thông</h4>
         <div>${UI.escapeHtml(mix ? mix.promotion : "Chưa nhập")}</div>
       </div>
     </div>

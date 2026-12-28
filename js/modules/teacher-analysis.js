@@ -5,10 +5,10 @@
    ============================================================ */
 
 const P_GROUPS = [
-  { key: "Product", label: "Product (Sản phẩm)" },
-  { key: "Price", label: "Price (Giá)" },
-  { key: "Place", label: "Place (Phân phối)" },
-  { key: "Promotion", label: "Promotion (Truyền thông)" }
+  { key: "Product", label: "Sản phẩm" },
+  { key: "Price", label: "Giá" },
+  { key: "Place", label: "Phân phối" },
+  { key: "Promotion", label: "Truyền thông" }
 ];
 
 document.addEventListener("DOMContentLoaded", () => {

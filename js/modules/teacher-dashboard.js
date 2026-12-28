@@ -5,7 +5,7 @@
    ============================================================ */
 
 document.addEventListener("DOMContentLoaded", () => {
-  UI.initLayout("dashboard", "Dashboard giảng viên", "Tổng quan lớp học, học liệu và tiến độ chấm bài");
+  UI.initLayout("dashboard", "Bảng điều khiển giảng viên", "Tổng quan lớp học, học liệu và tiến độ chấm bài");
   loadDashboard();
 });
 
@@ -39,10 +39,10 @@ async function loadDashboard() {
       <div class="stat-card">
         <div class="stat-label">Sinh viên trong lớp</div>
         <div class="stat-value">${students.length}</div>
-        <div class="stat-note">Môn Nguyên lý Marketing</div>
+        <div class="stat-note">Môn Nguyên lý Tiếp thị</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Chiến dịch & Case study</div>
+        <div class="stat-label">Chiến dịch & Tình huống</div>
         <div class="stat-value">${activeCampaigns.length}</div>
         <div class="stat-note">${topics.length} chủ đề lý thuyết</div>
       </div>
@@ -95,7 +95,7 @@ async function loadDashboard() {
 
     // Chien dich moi nhat
     if (!activeCampaigns.length) {
-      UI.renderEmpty(campaignEl, "Chưa có chiến dịch nào", "Hãy sang trang Chiến dịch & Case study để tạo mới.");
+      UI.renderEmpty(campaignEl, "Chưa có chiến dịch nào", "Hãy sang trang Chiến dịch & Tình huống để tạo mới.");
     } else {
       campaignEl.innerHTML = `
         <div class="table-wrap">
@@ -115,7 +115,7 @@ async function loadDashboard() {
                     <tr>
                       <td>
                         <strong>${UI.escapeHtml(c.name)}</strong>
-                        <div class="text-muted">${UI.escapeHtml(c.brand)} ${c.isCaseStudy ? "· Case study" : ""}</div>
+                        <div class="text-muted">${UI.escapeHtml(c.brand)} ${c.isCaseStudy ? "· Tình huống" : ""}</div>
                       </td>
                       <td>${UI.escapeHtml(c.segment)}</td>
                       <td>${UI.badgeStatus(c.status)}</td>

@@ -10,6 +10,9 @@ let submissionsData = [];
 let editingExerciseId = null;
 let gradingSubmissionId = null;
 
+const FOCUS_LABELS = { Product: "Sản phẩm", Price: "Giá", Place: "Phân phối", Promotion: "Truyền thông" };
+const focusLabel = (p) => FOCUS_LABELS[p] || p || "";
+
 document.addEventListener("DOMContentLoaded", () => {
   UI.initLayout(
     "exercise",
@@ -103,7 +106,7 @@ function renderExercises() {
                     <strong>${UI.escapeHtml(e.title)}</strong>
                     <div class="text-muted">${UI.escapeHtml(e.prompt)}</div>
                   </td>
-                  <td><span class="badge badge-info">${UI.escapeHtml(e.focusP)}</span></td>
+                  <td><span class="badge badge-info">${UI.escapeHtml(focusLabel(e.focusP))}</span></td>
                   <td>${UI.escapeHtml(e.dueDate)}</td>
                   <td>${count} bài</td>
                   <td>${UI.badgeStatus(e.status)}</td>
@@ -155,7 +158,7 @@ function renderSubmissions() {
                   <td><strong>${UI.escapeHtml(s.studentName)}</strong></td>
                   <td>
                     ${UI.escapeHtml(ex ? ex.title : "Bài tập #" + s.exerciseId)}
-                    <div class="text-muted">${ex ? UI.escapeHtml(ex.focusP) : ""}</div>
+                    <div class="text-muted">${ex ? UI.escapeHtml(focusLabel(ex.focusP)) : ""}</div>
                   </td>
                   <td>${UI.escapeHtml(s.submittedAt)}</td>
                   <td><strong>${s.score !== null && s.score !== undefined ? s.score + " / 10" : "—"}</strong></td>

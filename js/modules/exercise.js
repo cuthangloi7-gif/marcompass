@@ -95,7 +95,7 @@ function formMarkup(ex, draft, isResubmit) {
       <textarea id="ans-${key}" class="form-control mc-textarea" data-answer="${key}" placeholder="${escapeHtml(g.placeholder)}" aria-describedby="ans-${key}-err ans-${key}-count">${escapeHtml(value)}</textarea>
       <p class="mc-error" id="ans-${key}-err" hidden></p>
       <div class="mc-answer-foot">
-        <span>Nêu rõ quyết định marketing và lý do phù hợp với phân khúc mục tiêu.</span>
+        <span>Nêu rõ quyết định tiếp thị và lý do phù hợp với phân khúc mục tiêu.</span>
         <span class="mc-char-count${len >= MIN_ANSWER_LENGTH ? " is-ok" : ""}" id="ans-${key}-count">${len} ký tự · tối thiểu ${MIN_ANSWER_LENGTH}</span>
       </div>
     </div>`;
@@ -150,13 +150,13 @@ function referenceMarkup(ex) {
         const text = String(mix[key] || "").trim();
         return `<div class="mc-answer-view mc-p-${key}">
           <div class="mc-answer-view-head">${g.icon} ${g.name} <small>${g.en}</small></div>
-          <p>${text ? escapeHtml(text) : "Case study chưa cập nhật nhánh này."}</p>
+          <p>${text ? escapeHtml(text) : "Tình huống chưa cập nhật nhánh này."}</p>
         </div>`;
       }).join("")
-    : `<p class="mc-details-note">Case study chưa có mô tả 4P để đối chiếu.</p>`;
+    : `<p class="mc-details-note">Tình huống chưa có mô tả 4P để đối chiếu.</p>`;
   return `<details class="mc-details">
-    <summary>📖 Đáp án tham khảo từ case study ${escapeHtml(camp ? camp.name : "")}</summary>
-    <p class="mc-details-note">Đây là mô tả 4P gốc của case study, dùng để đối chiếu với bài làm của bạn — không phải đáp án duy nhất.</p>
+    <summary>📖 Đáp án tham khảo từ tình huống ${escapeHtml(camp ? camp.name : "")}</summary>
+    <p class="mc-details-note">Đây là mô tả 4P gốc của tình huống, dùng để đối chiếu với bài làm của bạn — không phải đáp án duy nhất.</p>
     ${contentHtml}
   </details>`;
 }
@@ -176,7 +176,7 @@ function detailMarkup(ex, sub) {
         <div class="mc-ex-meta">
           <span>📚 ${escapeHtml(topic ? topic.title : "Chung")}</span>
           <span>⏰ Hạn nộp: ${formatDate(ex.dueDate)}</span>
-          ${camp ? `<span>🎯 Case study: <a href="${pageUrl("visitor-sim-preview.html")}?campaign=${camp.id}">${escapeHtml(camp.name)}</a></span>` : ""}
+          ${camp ? `<span>🎯 Tình huống: <a href="${pageUrl("visitor-sim-preview.html")}?campaign=${camp.id}">${escapeHtml(camp.name)}</a></span>` : ""}
           ${seg ? `<span>🧩 Phân khúc: ${escapeHtml(seg.emoji)} ${escapeHtml(seg.name)}</span>` : ""}
           <span>🏆 Tối đa ${ex.maxScore || 10} điểm</span>
         </div>
@@ -227,7 +227,7 @@ function renderAll() {
       <div class="mc-state-icon" aria-hidden="true">📝</div>
       <h3>Chưa có bài tập nào</h3>
       <p>Hiện chưa có bài tập thực hành nào được giao. Hãy quay lại sau khi giảng viên mở bài mới.</p>
-      <div class="mc-state-actions"><a class="mc-btn mc-btn-primary" href="${pageUrl("student-dashboard.html")}">Về Dashboard</a></div>
+      <div class="mc-state-actions"><a class="mc-btn mc-btn-primary" href="${pageUrl("student-dashboard.html")}">Về Bảng điều khiển</a></div>
     </div>`;
     return;
   }
@@ -293,7 +293,7 @@ function openSubmitDialog() {
       ta.classList.add("is-invalid");
       ta.setAttribute("aria-invalid", "true");
       if (errEl) {
-        errEl.textContent = `Nhánh ${g.name} cần tối thiểu ${MIN_ANSWER_LENGTH} ký tự (hiện có ${value.length}). Hãy nêu thêm quyết định marketing và lý do.`;
+        errEl.textContent = `Nhánh ${g.name} cần tối thiểu ${MIN_ANSWER_LENGTH} ký tự (hiện có ${value.length}). Hãy nêu thêm quyết định tiếp thị và lý do.`;
         errEl.hidden = false;
       }
       if (!firstInvalid) firstInvalid = ta;

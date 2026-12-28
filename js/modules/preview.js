@@ -56,7 +56,7 @@ function renderContent() {
     content.innerHTML = `<div class="mc-state">
       <div class="mc-state-icon" aria-hidden="true">🧭</div>
       <h3>Chưa có chiến dịch công khai</h3>
-      <p>Giảng viên chưa chia sẻ chiến dịch nào cho khách xem trước. Hãy quay lại bộ thư viện case study.</p>
+      <p>Giảng viên chưa chia sẻ chiến dịch nào cho khách xem trước. Hãy quay lại bộ thư viện tình huống.</p>
       <div class="mc-state-actions"><a class="mc-btn mc-btn-primary" href="${pageUrl("visitor-campaign-gallery.html")}">Xem bộ thư viện</a></div>
     </div>`;
     return;
@@ -105,12 +105,12 @@ function renderContent() {
         ? `<div class="mc-section-head mc-mt-4 mc-mb-3">
       <span class="mc-eyebrow">Chiến lược 4P</span>
       <h2 class="mc-section-title">Bốn nhánh chiến lược của ${escapeHtml(c.name)}</h2>
-      <p class="mc-section-desc">Mỗi nhánh nêu rõ vai trò trong Marketing mix và cách thương hiệu triển khai trên thực tế.</p>
+      <p class="mc-section-desc">Mỗi nhánh nêu rõ vai trò trong hỗn hợp tiếp thị và cách thương hiệu triển khai trên thực tế.</p>
     </div>
     <div class="mc-p-grid">${pCards}</div>
 
     <div class="mc-section-head mc-mt-5 mc-mb-3">
-      <span class="mc-eyebrow">Customer Journey</span>
+      <span class="mc-eyebrow">Hành trình khách hàng</span>
       <h2 class="mc-section-title">Hành trình khách hàng qua 5 giai đoạn</h2>
       <p class="mc-section-desc">Từ lúc khách hàng lần đầu biết đến thương hiệu cho tới khi trở thành khách hàng trung thành.</p>
     </div>
@@ -121,15 +121,15 @@ function renderContent() {
     <div class="mc-cta-band mc-mt-5">
       <div>
         <h2>Sẵn sàng tự tay xây chiến dịch 4P?</h2>
-        <p>Mở Studio 4P để điền từng nhánh theo hướng dẫn, lưu nháp và hoàn thành chiến dịch của riêng bạn.</p>
+        <p>Mở Xưởng 4P để điền từng nhánh theo hướng dẫn, lưu nháp và hoàn thành chiến dịch của riêng bạn.</p>
       </div>
       <div class="mc-cta-actions">
         ${
           user
-            ? `<a class="mc-btn mc-btn-light mc-btn-lg" href="${pageUrl("student-campaign-sim.html")}">Vào Studio 4P ${icon("arrow-right", 16)}</a>`
+            ? `<a class="mc-btn mc-btn-light mc-btn-lg" href="${pageUrl("student-campaign-sim.html")}">Vào Xưởng 4P ${icon("arrow-right", 16)}</a>`
             : `<a class="mc-btn mc-btn-light mc-btn-lg" href="${loginUrl}">Đăng nhập &amp; thực hành</a>`
         }
-        <a class="mc-btn mc-btn-ghost mc-btn-lg" href="${pageUrl("visitor-campaign-gallery.html")}">Xem tất cả case study</a>
+        <a class="mc-btn mc-btn-ghost mc-btn-lg" href="${pageUrl("visitor-campaign-gallery.html")}">Xem tất cả tình huống</a>
       </div>
     </div>
   `;

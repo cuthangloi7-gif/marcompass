@@ -211,7 +211,7 @@ function personaMarkup(seg) {
           </a>`
         )
         .join("")
-    : `<p class="mc-panel-sub mc-mb-0">Chưa có case study nào nhắm tới phân khúc này.</p>`;
+    : `<p class="mc-panel-sub mc-mb-0">Chưa có tình huống nào nhắm tới phân khúc này.</p>`;
 
   return `<div class="mc-persona-head">
       <span class="mc-persona-emoji" aria-hidden="true">${escapeHtml(seg.emoji)}</span>
@@ -243,7 +243,7 @@ function personaMarkup(seg) {
       <div class="mc-tag-list">${channels.map((ch) => `<span class="mc-tag">${escapeHtml(ch)}</span>`).join("")}</div>
     </div>
     <div class="mc-persona-section">
-      <p class="mc-persona-label">Case study nhắm tới phân khúc này</p>
+      <p class="mc-persona-label">Tình huống nhắm tới phân khúc này</p>
       <div class="mc-linked-list">${linkedHtml}</div>
     </div>`;
 }

@@ -5,8 +5,8 @@ import { CAMPAIGN_STATUS } from "../constants.js";
 const user = initLayout({ active: "home" });
 
 const DASHBOARD_LABELS = {
-  student: "Vào Dashboard sinh viên",
-  teacher: "Vào Dashboard giảng viên",
+  student: "Vào Bảng điều khiển sinh viên",
+  teacher: "Vào Bảng điều khiển giảng viên",
   admin: "Vào trang quản trị"
 };
 
@@ -25,12 +25,12 @@ function applyLoggedInCtas(sessionUser) {
   if (ctaTitle) ctaTitle.textContent = `Chào ${sessionUser.name}, tiếp tục hành trình của bạn!`;
   const ctaText = document.querySelector("[data-home-cta-text]");
   if (ctaText) {
-    ctaText.textContent = `Bạn đang đăng nhập với vai trò ${roleLabel(sessionUser.role)}. Mở lại Dashboard để xem tiến độ, hoặc ghé bộ case study để ôn nhanh 4P.`;
+    ctaText.textContent = `Bạn đang đăng nhập với vai trò ${roleLabel(sessionUser.role)}. Mở lại Bảng điều khiển để xem tiến độ, hoặc ghé bộ tình huống để ôn nhanh 4P.`;
   }
   const ctaActions = document.querySelector("[data-home-cta-actions]");
   if (ctaActions) {
     ctaActions.innerHTML = `<a class="mc-btn mc-btn-light mc-btn-lg" href="${roleHome}">${escapeHtml(label)}</a>
-      <a class="mc-btn mc-btn-ghost mc-btn-lg" href="${pageUrl("visitor-campaign-gallery.html")}">Xem bộ case study</a>`;
+      <a class="mc-btn mc-btn-ghost mc-btn-lg" href="${pageUrl("visitor-campaign-gallery.html")}">Xem bộ tình huống</a>`;
   }
 }
 
@@ -74,7 +74,7 @@ function renderCampaigns(campaigns, segments) {
   if (!campaigns.length) {
     campaignsHost.innerHTML = `<div class="mc-state" style="grid-column: 1 / -1;">
       <div class="mc-state-icon" aria-hidden="true">🧭</div>
-      <h3>Chưa có case study nào</h3>
+      <h3>Chưa có tình huống nào</h3>
       <p>Các chiến dịch mẫu sẽ sớm được giảng viên chia sẻ tại đây.</p>
     </div>`;
     return;
@@ -113,7 +113,7 @@ async function loadHome() {
     ]);
 
     renderStats([
-      { icon: "🃏", tone: "primary", value: campaigns.length, label: "Case study 4P" },
+      { icon: "🃏", tone: "primary", value: campaigns.length, label: "Tình huống 4P" },
       { icon: "📚", tone: "success", value: topics.length, label: "Chương học trực quan" },
       { icon: "🫧", tone: "warning", value: segs.length, label: "Phân khúc khách hàng" },
       { icon: "📝", tone: "danger", value: exercises.length, label: "Bài tập thực hành" }

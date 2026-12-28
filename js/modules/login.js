@@ -163,7 +163,7 @@ form.addEventListener("submit", async (event) => {
 
 function renderDemoAccounts(users) {
   if (!users.length) {
-    demoAccounts.innerHTML = `<p class="mc-demo-note">Chưa có tài khoản demo.</p>`;
+    demoAccounts.innerHTML = `<p class="mc-demo-note">Chưa có tài khoản mẫu.</p>`;
     return;
   }
   demoAccounts.innerHTML = users
@@ -202,7 +202,7 @@ function renderDemoAccounts(users) {
 if (currentUser) {
   alreadyLogged.innerHTML = `<span class="mc-notice-icon" aria-hidden="true">👋</span>
     <div class="mc-notice-body">
-      <p>Bạn đang đăng nhập với tư cách <strong>${escapeHtml(currentUser.name)}</strong>. Bạn có thể tiếp tục vào Dashboard hoặc đăng nhập tài khoản khác bên dưới.</p>
+      <p>Bạn đang đăng nhập với tư cách <strong>${escapeHtml(currentUser.name)}</strong>. Bạn có thể tiếp tục vào Bảng điều khiển hoặc đăng nhập tài khoản khác bên dưới.</p>
     </div>
     <a class="mc-btn mc-btn-sm mc-btn-primary mc-notice-action" href="${
       redirectTarget || pageUrl(ROLE_HOME[currentUser.role] || "student")
@@ -218,7 +218,7 @@ async function loadDemoAccounts() {
     const picks = [...byRole("student").slice(0, 2), ...byRole("teacher").slice(0, 1), ...adminPicks];
     renderDemoAccounts(picks);
   } catch (err) {
-    demoAccounts.innerHTML = `<div class="mc-notice mc-notice-danger"><span class="mc-notice-icon" aria-hidden="true">⚠️</span><div class="mc-notice-body"><p>Không tải được tài khoản demo. Bạn vẫn có thể đăng nhập bằng email và mật khẩu 123456.</p></div></div>`;
+    demoAccounts.innerHTML = `<div class="mc-notice mc-notice-danger"><span class="mc-notice-icon" aria-hidden="true">⚠️</span><div class="mc-notice-body"><p>Không tải được tài khoản mẫu. Bạn vẫn có thể đăng nhập bằng email và mật khẩu 123456.</p></div></div>`;
     console.error(err);
   }
 }
@@ -229,6 +229,6 @@ if (!SHOW_ADMIN_DEMO) {
   const demoNote = document.querySelector(".mc-demo-note");
   if (demoNote) {
     demoNote.innerHTML =
-      "Giảng viên cũng dùng mật khẩu demo <b>123456</b> với email trường (vd: dung.pham@e.tlu.edu.vn).";
+      "Giảng viên cũng dùng mật khẩu mẫu <b>123456</b> với email trường (vd: dung.pham@e.tlu.edu.vn).";
   }
 }

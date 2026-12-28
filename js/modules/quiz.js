@@ -63,13 +63,13 @@ function renderSetup() {
     .join("");
 
   host.innerHTML = `<div class="mc-quiz-setup mc-card">
-    <h2 class="mc-quiz-title">🎯 Chọn chủ đề luyện quiz</h2>
-    <p class="mc-quiz-sub">Ngân hàng <strong>${QUIZ_BANK.length} câu hỏi</strong> về Marketing 4P, STP và hành trình khách hàng. Trả lời xong có giải thích ngay từng câu.</p>
+    <h2 class="mc-quiz-title">🎯 Chọn chủ đề luyện trắc nghiệm</h2>
+    <p class="mc-quiz-sub">Ngân hàng <strong>${QUIZ_BANK.length} câu hỏi</strong> về Tiếp thị 4P, STP và hành trình khách hàng. Trả lời xong có giải thích ngay từng câu.</p>
     <div class="mc-quiz-chiprow">${chips}</div>
     <h3 class="mc-quiz-h3">Số câu mỗi lượt</h3>
     <div class="mc-quiz-chiprow">${sizes}</div>
     ${best ? `<p class="mc-quiz-best">🏆 Điểm tốt nhất của bạn: <strong>${best.score}/${best.total}</strong> (${Math.round((best.score / best.total) * 100)}%)</p>` : ""}
-    <button type="button" class="mc-btn mc-btn-primary mc-quiz-start" id="quizStart">Bắt đầu làm quiz →</button>
+    <button type="button" class="mc-btn mc-btn-primary mc-quiz-start" id="quizStart">Bắt đầu làm bài →</button>
   </div>`;
 
   host.querySelectorAll("[data-cat]").forEach((btn) =>
@@ -115,7 +115,7 @@ function renderQuestion() {
       <span class="mc-quiz-count">Câu ${state.idx + 1}/${total}</span>
       <span class="mc-quiz-score">Điểm: ${state.score}</span>
     </div>
-    <div class="mc-quiz-bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ làm quiz">
+    <div class="mc-quiz-bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ làm bài">
       <span style="width:${pct}%"></span>
     </div>
     <h2 class="mc-quiz-question">${escapeHtml(q.q)}</h2>
@@ -157,7 +157,7 @@ function renderQuestion() {
       });
       const exp = document.getElementById("quizExp");
       exp.hidden = false;
-      exp.className = `mc-quiz-exp ${correct ? "is-ok" : "is-bad"}`;
+      exp.className = `mc-trắc nghiệm-exp ${correct ? "is-ok" : "is-bad"}`;
       exp.innerHTML = `<strong>${correct ? "✅ Chính xác!" : `❌ Chưa đúng — đáp án: ${"ABCD"[q.a]}`}</strong> ${escapeHtml(q.exp)}`;
       document.querySelector(".mc-quiz-score").textContent = `Điểm: ${state.score}`;
       nextBtn.hidden = false;
@@ -177,7 +177,7 @@ function renderQuestion() {
 
 /* ---------- Result ---------- */
 function gradeInfo(pct) {
-  if (pct >= 90) return { emoji: "👑", text: "Xuất sắc — chuẩn giám đốc marketing tương lai!" };
+  if (pct >= 90) return { emoji: "👑", text: "Xuất sắc — chuẩn giám đốc tiếp thị tương lai!" };
   if (pct >= 75) return { emoji: "🌟", text: "Rất tốt — bạn đã nắm chắc kiến thức." };
   if (pct >= 50) return { emoji: "📈", text: "Khá — làm thêm vài lượt để lên tay nhé." };
   return { emoji: "🧭", text: "Cần luyện thêm — thử lại với chủ đề nhỏ hơn." };

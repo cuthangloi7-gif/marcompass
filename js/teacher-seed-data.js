@@ -10,18 +10,18 @@ window.SEED_DATA = {
     { "id": 7, "name": "Quản trị viên Hệ thống", "role": "admin", "email": "admin@tlus.edu.vn", "className": "SYSTEM", "status": "active", "createdAt": "2026-08-15" }
   ],
   "courses": [
-    { "id": 1, "code": "MKT101", "name": "Nguyên lý Marketing", "semester": "HK1 2026-2027", "teacherId": 6, "studentCount": 5, "status": "active", "createdAt": "2026-08-25" },
-    { "id": 2, "code": "MKT202", "name": "Marketing Kỹ thuật số", "semester": "HK1 2026-2027", "teacherId": 6, "studentCount": 38, "status": "active", "createdAt": "2026-08-25" },
+    { "id": 1, "code": "MKT101", "name": "Nguyên lý Tiếp thị", "semester": "HK1 2026-2027", "teacherId": 6, "studentCount": 5, "status": "active", "createdAt": "2026-08-25" },
+    { "id": 2, "code": "MKT202", "name": "Tiếp thị Kỹ thuật số", "semester": "HK1 2026-2027", "teacherId": 6, "studentCount": 38, "status": "active", "createdAt": "2026-08-25" },
     { "id": 3, "code": "MKT205", "name": "Quản trị Thương hiệu", "semester": "HK2 2026-2027", "teacherId": 6, "studentCount": 0, "status": "draft", "createdAt": "2026-09-10" },
     { "id": 4, "code": "MKT210", "name": "Hành vi Khách hàng", "semester": "HK1 2026-2027", "teacherId": 6, "studentCount": 42, "status": "active", "createdAt": "2026-08-28" },
-    { "id": 5, "code": "MKT301", "name": "Chiến lược Marketing tích hợp", "semester": "HK2 2025-2026", "teacherId": 6, "studentCount": 40, "status": "archived", "createdAt": "2026-01-10" }
+    { "id": 5, "code": "MKT301", "name": "Chiến lược Tiếp thị tích hợp", "semester": "HK2 2025-2026", "teacherId": 6, "studentCount": 40, "status": "archived", "createdAt": "2026-01-10" }
   ],
   "topics": [
     {
       "id": 1,
       "courseId": 1,
       "chapter": "Chương 1",
-      "title": "Tổng quan về Marketing & Giá trị khách hàng",
+      "title": "Tổng quan về Tiếp thị & Giá trị khách hàng",
       "summary": "Hiểu nhu cầu, mong muốn, cầu thị trường và cách doanh nghiệp tạo giá trị bền vững.",
       "example": "Vinamilk định vị sữa tươi sạch 100% đáp ứng nhu cầu dinh dưỡng hằng ngày của gia đình Việt.",
       "durationMinutes": 45,
@@ -67,7 +67,7 @@ window.SEED_DATA = {
       "chapter": "Chương 5",
       "title": "Hành trình khách hàng (Customer Journey)",
       "summary": "Theo dõi 5 giai đoạn Nhận biết → Cân nhắc → Mua → Sử dụng → Trung thành và tối ưu điểm chạm.",
-      "example": "Shopee tối ưu từ quảng cáo flash sale đến trải nghiệm freeship và nhắc mua lại qua app.",
+      "example": "Shopee tối ưu từ quảng cáo flash sale đến trải nghiệm freeship và nhắc mua lại qua ứng dụng.",
       "durationMinutes": 50,
       "status": "draft",
       "updatedAt": "2026-09-25"
@@ -152,19 +152,19 @@ window.SEED_DATA = {
     { "id": 2, "campaignId": 2, "product": "Lon & thùng Coca-Cola phiên bản Tết én vàng", "price": "Giá niêm yết 195.000đ/thùng, tặng kèm ly thủy tinh", "place": "Siêu thị, tạp hóa toàn quốc, sàn TMĐT", "promotion": "TVC truyền hình, billboard, chiến dịch mạng xã hội #VeNhaAnTet" },
     { "id": 3, "campaignId": 3, "product": "Ba lô chống nước làm từ vải nhựa tái chế, ngăn laptop 15.6 inch", "price": "399.000đ/chiếc, mua nhóm 3 giảm 15%", "place": "Website chính hãng, Shopee Mall, cửa hàng đại lý trường học", "promotion": "Video thử nghiệm chống nước trên TikTok, booth trải nghiệm tân sinh viên" },
     { "id": 4, "campaignId": 4, "product": "Yến mạch trái cây sấy lạnh đóng gói khẩu phần 50g", "price": "22.000đ/gói, gói tháng 20 gói giá 390.000đ", "place": "Cửa hàng tiện lợi, ứng dụng giao hàng, đặt định kỳ website", "promotion": "Phát mẫu thử sáng thứ 2, voucher 25% cho đơn đầu tiên" },
-    { "id": 5, "campaignId": 5, "product": "Giày chạy bộ đế nhẹ thoáng khí phiên bản Xanh", "price": "899.000đ - 1.199.000đ/đôi", "place": "Chuỗi cửa hàng Biti's, website, gian hàng chính hãng online", "promotion": "Sự kiện chạy cộng đồng, KOL thể thao, thử thách Strava" },
+    { "id": 5, "campaignId": 5, "product": "Giày chạy bộ đế nhẹ thoáng khí phiên bản Xanh", "price": "899.000đ - 1.199.000đ/đôi", "place": "Chuỗi cửa hàng Biti's, website, gian hàng chính hãng trực tuyến", "promotion": "Sự kiện chạy cộng đồng, KOL thể thao, thử thách Strava" },
     { "id": 6, "campaignId": 6, "product": "Khóa học giao tiếp trực tuyến 12 buổi có trợ giảng", "price": "1.200.000đ/khóa, học thử 2 buổi miễn phí", "place": "Zoom, landing page đăng ký, fanpage Facebook", "promotion": "Quảng cáo Facebook, livestream chữa phát âm miễn phí" }
   ],
   "journeys": [
     { "id": 1, "campaignId": 1, "stage": "Nhận biết", "touchpoint": "Video TikTok & poster ở căng-tin", "emotion": "Tò mò", "action": "Dừng lại xem và quét QR tìm hiểu" },
     { "id": 2, "campaignId": 1, "stage": "Cân nhắc", "touchpoint": "Trang sản phẩm Shopee & đánh giá", "emotion": "Cân nhắc", "action": "So sánh giá và đọc bình luận người mua" },
-    { "id": 3, "campaignId": 1, "stage": "Mua", "touchpoint": "Quầy pop-up & giỏ hàng online", "emotion": "Hào hứng", "action": "Áp mã sinh viên và đặt mua gói thử" },
+    { "id": 3, "campaignId": 1, "stage": "Mua", "touchpoint": "Quầy pop-up & giỏ hàng trực tuyến", "emotion": "Hào hứng", "action": "Áp mã sinh viên và đặt mua gói thử" },
     { "id": 4, "campaignId": 1, "stage": "Sử dụng", "touchpoint": "Hướng dẫn pha in trên bao bì", "emotion": "Hài lòng", "action": "Pha uống buổi sáng trước giờ lên lớp" },
     { "id": 5, "campaignId": 1, "stage": "Trung thành", "touchpoint": "Nhóm Facebook khách hàng thân thiết", "emotion": "Tin tưởng", "action": "Mua lại theo tháng và giới thiệu bạn cùng phòng" }
   ],
   "segments": [
     { "id": 1, "name": "Sinh viên", "ageRange": "18 - 22 tuổi", "income": "Thấp - Trung bình", "needs": "Giá hợp lý, tiện lợi, hợp xu hướng mạng xã hội", "channel": "TikTok, Facebook, Shopee" },
-    { "id": 2, "name": "Nhân viên văn phòng", "ageRange": "23 - 35 tuổi", "income": "Trung bình - Khá", "needs": "Tiết kiệm thời gian, chất lượng ổn định, giao nhanh", "channel": "LinkedIn, Facebook, App giao hàng" },
+    { "id": 2, "name": "Nhân viên văn phòng", "ageRange": "23 - 35 tuổi", "income": "Trung bình - Khá", "needs": "Tiết kiệm thời gian, chất lượng ổn định, giao nhanh", "channel": "LinkedIn, Facebook, Ứng dụng giao hàng" },
     { "id": 3, "name": "Gia đình trẻ", "ageRange": "27 - 40 tuổi", "income": "Khá", "needs": "An toàn sức khỏe, gói tiết kiệm, uy tín thương hiệu", "channel": "TV, Siêu thị, YouTube" },
     { "id": 4, "name": "Gen Z yêu thể thao", "ageRange": "18 - 26 tuổi", "income": "Trung bình", "needs": "Năng động, thiết kế cá tính, cộng đồng truyền cảm hứng", "channel": "Instagram, TikTok, Strava" },
     { "id": 5, "name": "Chủ quán nhỏ", "ageRange": "28 - 45 tuổi", "income": "Khá", "needs": "Giá sỉ ổn định, hỗ trợ giao định kỳ, tư vấn bán hàng", "channel": "Zalo OA, Hội nhóm kinh doanh" }
@@ -277,7 +277,7 @@ window.SEED_DATA = {
       "studentId": 2,
       "studentName": "Trần Quốc Bảo",
       "submittedAt": "2026-10-04",
-      "content": "Nên bán tại cửa hàng tiện lợi gần văn phòng và app giao hàng buổi sáng.",
+      "content": "Nên bán tại cửa hàng tiện lợi gần văn phòng và ứng dụng giao hàng buổi sáng.",
       "status": "graded",
       "score": 6,
       "feedback": "Chọn kênh hợp lý, cần bổ sung chi phí trưng bày và chiết khấu."

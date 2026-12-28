@@ -12,13 +12,13 @@ const code = host ? host.dataset.mcStatus : "404";
 
 const links = [
   { href: pageUrl("index.html"), label: "Về trang chủ", primary: true },
-  { href: pageUrl("visitor-campaign-gallery.html"), label: "Xem thư viện case study", primary: false }
+  { href: pageUrl("visitor-campaign-gallery.html"), label: "Xem thư viện tình huống", primary: false }
 ];
 
 if (user) {
   links.splice(1, 0, {
     href: pageUrl(ROLE_HOME[user.role] || ROLE_HOME.student),
-    label: `Dashboard ${user.role === "admin" ? "quản trị" : user.role === "teacher" ? "giảng viên" : "sinh viên"}`,
+    label: `Bảng điều khiển ${user.role === "admin" ? "quản trị" : user.role === "teacher" ? "giảng viên" : "sinh viên"}`,
     primary: false
   });
 } else {

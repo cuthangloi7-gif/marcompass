@@ -8,8 +8,8 @@
 
 (function () {
   const NAV_ITEMS = [
-    { href: "teacher-dashboard.html", label: "Dashboard giảng viên", key: "dashboard" },
-    { href: "teacher-campaign-manage.html", label: "Chiến dịch & Case study", key: "campaign" },
+    { href: "teacher-dashboard.html", label: "Bảng điều khiển giảng viên", key: "dashboard" },
+    { href: "teacher-campaign-manage.html", label: "Chiến dịch & Tình huống", key: "campaign" },
     { href: "teacher-topic-manage.html", label: "Quản lý lý thuyết", key: "topic" },
     { href: "teacher-exercise-build.html", label: "Bài tập & Chấm điểm", key: "exercise" },
     { href: "teacher-analysis.html", label: "Phân tích lớp", key: "analysis" }

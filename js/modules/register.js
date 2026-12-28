@@ -93,7 +93,7 @@ form.addEventListener("submit", async (event) => {
     stateHost.innerHTML = stateBlock({
       icon: "🎉",
       title: `Đã tạo tài khoản ${created.name}`,
-      desc: "Tài khoản đã nằm trong kho users. Đăng nhập để bắt đầu với Studio 4P.",
+      desc: "Tài khoản đã nằm trong kho users. Đăng nhập để bắt đầu với Xưởng 4P.",
       actions: `<a class="mc-btn mc-btn-primary mc-btn-sm" href="${pageUrl("login.html")}">Đến trang đăng nhập</a>`,
       tone: "success"
     });

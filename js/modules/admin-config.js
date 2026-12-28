@@ -125,11 +125,11 @@ function renderCaseTable() {
   if (!rows.length) {
     caseHost.innerHTML = stateBlock({
       icon: state.db.campaigns.length ? "🔍" : "📚",
-      title: state.db.campaigns.length ? "Không có case study phù hợp bộ lọc" : "Kho case study đang trống",
+      title: state.db.campaigns.length ? "Không có tình huống phù hợp bộ lọc" : "Kho tình huống đang trống",
       desc: state.db.campaigns.length
         ? "Đổi từ khoá, ngành hoặc trạng thái duyệt để thấy kết quả."
-        : "Thêm case study đầu tiên để sinh viên có dữ liệu thực hành mô phỏng 4P.",
-      actions: `<button type="button" class="mc-btn mc-btn-primary mc-btn-sm" data-mc-add>+ Thêm case study</button>`,
+        : "Thêm tình huống đầu tiên để sinh viên có dữ liệu thực hành mô phỏng 4P.",
+      actions: `<button type="button" class="mc-btn mc-btn-primary mc-btn-sm" data-mc-add>+ Thêm tình huống</button>`,
       tone: "info"
     });
     caseHost.querySelector("[data-mc-add]")?.addEventListener("click", () => openCaseDialog(null));
@@ -155,7 +155,7 @@ function renderCaseTable() {
         <td>${escapeHtml(c.industry || "—")}</td>
         <td>${escapeHtml(segment ? segment.name : "Chưa gắn phân khúc")}</td>
         <td>${tag(status.label, CAMPAIGN_TONE[c.status] || "neutral")}</td>
-        <td>${tag(hasMix && hasJourney ? "Đủ 4P + Journey" : hasMix ? "Thiếu Journey" : "Thiếu Marketing Mix", hasMix && hasJourney ? "success" : "warning")}</td>
+        <td>${tag(hasMix && hasJourney ? "Đủ 4P + Hành trình" : hasMix ? "Thiếu Hành trình" : "Thiếu hỗn hợp tiếp thị", hasMix && hasJourney ? "success" : "warning")}</td>
         <td>${c.isPublic ? tag("Công khai", "success") : tag("Chờ duyệt", "info")}</td>
         <td>${formatDate(c.updatedAt || c.createdAt)}</td>
         <td class="mc-cell-actions">
@@ -168,9 +168,9 @@ function renderCaseTable() {
     .join("");
 
   caseHost.innerHTML = `
-    <p class="mc-result-info">Hiển thị <b>${rows.length}</b> / ${state.db.campaigns.length} case study</p>
+    <p class="mc-result-info">Hiển thị <b>${rows.length}</b> / ${state.db.campaigns.length} tình huống</p>
     <div class="mc-table-wrap">
-      <table class="mc-table" aria-label="Kho case study Marketing dùng cho mô phỏng 4P">
+      <table class="mc-table" aria-label="Kho tình huống Tiếp thị dùng cho mô phỏng 4P">
         <thead>
           <tr>
             <th scope="col">Chiến dịch</th>
@@ -191,8 +191,8 @@ function renderCaseTable() {
 
 function fillCaseDialog(target) {
   state.editingId = target ? target.id : null;
-  caseTitle.textContent = target ? `Sửa case study · ${target.name}` : "Thêm case study";
-  caseInfo.textContent = target ? `Định danh #${target.id}` : "Case study mới sẽ ở trạng thái bản nháp.";
+  caseTitle.textContent = target ? `Sửa tình huống · ${target.name}` : "Thêm tình huống";
+  caseInfo.textContent = target ? `Định danh #${target.id}` : "Tình huống mới sẽ ở trạng thái bản nháp.";
 
   document.getElementById("caseName").value = target ? target.name || "" : "";
   document.getElementById("caseBrand").value = target ? target.brand || "" : "";
@@ -267,10 +267,10 @@ async function handleCaseSubmit(event) {
   try {
     if (state.editingId) {
       await update("campaigns", state.editingId, payload);
-      showToast(`Đã cập nhật case study “${payload.name}”.`, "success", "Thành công");
+      showToast(`Đã cập nhật tình huống “${payload.name}”.`, "success", "Thành công");
     } else {
       await create("campaigns", { ...payload, createdBy: user.id });
-      showToast(`Đã thêm case study “${payload.name}”.`, "success", "Thành công");
+      showToast(`Đã thêm tình huống “${payload.name}”.`, "success", "Thành công");
     }
     closeCaseDialog();
     await reload();
@@ -278,7 +278,7 @@ async function handleCaseSubmit(event) {
     showToast(error.message, "danger", "Không lưu được");
   } finally {
     saveBtn.disabled = false;
-    saveBtn.textContent = "Lưu case study";
+    saveBtn.textContent = "Lưu tình huống";
   }
 }
 
@@ -300,11 +300,11 @@ async function togglePublic(target) {
 async function deleteCase(target) {
   const linkedExercises = state.db.exercises.filter((e) => e.campaignId === target.id).length;
   const ok = await confirmDialog({
-    title: `Xoá case study “${target.name}”?`,
+    title: `Xoá tình huống “${target.name}”?`,
     message: linkedExercises
-      ? `Case study này đang được ${linkedExercises} bài tập tham chiếu. Xoá sẽ làm các bài tập đó mất ngữ cảnh thực hành.`
+      ? `Tình huống này đang được ${linkedExercises} bài tập tham chiếu. Xoá sẽ làm các bài tập đó mất ngữ cảnh thực hành.`
       : "Hành động này không thể hoàn tác.",
-    confirmText: "Xoá case study",
+    confirmText: "Xoá tình huống",
     danger: true
   });
   if (!ok) return;
@@ -342,7 +342,7 @@ function integrityChecks() {
       fixable: false
     },
     {
-      label: "Chiến dịch thiếu bộ Marketing Mix 4P",
+      label: "Chiến dịch thiếu bộ Hỗn hợp tiếp thị 4P",
       detail: "Không có bản ghi mktMixes tương ứng nên không thể mô phỏng.",
       count: db.campaigns.filter((c) => !db.mktMixes.some((m) => m.campaignId === c.id)).length,
       tone: "warning",
@@ -350,7 +350,7 @@ function integrityChecks() {
     },
     {
       label: "Chiến dịch thiếu hành trình khách hàng",
-      detail: "Không có điểm chạm journeys nào gắn với chiến dịch.",
+      detail: "Không có điểm chạm hành trình nào gắn với chiến dịch.",
       count: db.campaigns.filter((c) => !db.journeys.some((j) => j.campaignId === c.id)).length,
       tone: "info",
       fixable: false
@@ -467,7 +467,7 @@ function renderSystem() {
           <span class="mc-tag">${MIN_ANSWER_LENGTH} ký tự</span>
         </div>
         <div class="mc-switch-row">
-          <div><strong>Mật khẩu tài khoản mẫu</strong><p>Dùng cho toàn bộ dữ liệu seed khi demo.</p></div>
+          <div><strong>Mật khẩu tài khoản mẫu</strong><p>Dùng cho toàn bộ dữ liệu seed khi mẫu.</p></div>
           <span class="mc-tag mc-tag-neutral">${DEMO_PASSWORD.replace(/./g, "•")}</span>
         </div>
         <div class="mc-switch-row">
@@ -477,7 +477,7 @@ function renderSystem() {
       </div>
       <div>
         <h2 class="mc-panel-title">Kho dữ liệu</h2>
-        <p class="mc-panel-sub">Toàn bộ hệ thống chạy trên mock API, không có backend thật.</p>
+        <p class="mc-panel-sub">Toàn bộ hệ thống chạy trên API giả lập, không có máy chủ thật.</p>
         <ul class="mc-check-list mc-check-list--stack">
           <li class="is-done"><span class="mc-check-mark" aria-hidden="true">✓</span><span>Tổng bản ghi</span><b style="margin-left:auto;">${totalRecords}</b></li>
           <li class="is-done"><span class="mc-check-mark" aria-hidden="true">✓</span><span>Nhóm dữ liệu</span><b style="margin-left:auto;">${COLLECTIONS.length}</b></li>
@@ -492,7 +492,7 @@ function renderSystem() {
           <span class="mc-notice-icon" aria-hidden="true">ℹ️</span>
           <div class="mc-notice-body">
             “Khôi phục dữ liệu gốc” gọi <code>resetDb()</code> trong <code>js/api.js</code>, xoá mọi thay đổi
-            đã tạo trong phiên demo và nạp lại <code>assets/data/seed.js</code>.
+            đã tạo trong phiên mẫu và nạp lại <code>assets/data/seed.js</code>.
             <a class="mc-link-more" href="${pageUrl("admin-dashboard.html")}">Về trang giám sát →</a>
           </div>
         </div>
@@ -514,7 +514,7 @@ function renderSystem() {
   document.getElementById("btnResetDb").addEventListener("click", async () => {
     const ok = await confirmDialog({
       title: "Khôi phục dữ liệu gốc?",
-      message: "Mọi người dùng, case study và bài nộp đã tạo trong phiên này sẽ bị xoá. Trang sẽ tải lại ngay sau đó.",
+      message: "Mọi người dùng, tình huống và bài nộp đã tạo trong phiên này sẽ bị xoá. Trang sẽ tải lại ngay sau đó.",
       confirmText: "Khôi phục và tải lại",
       danger: true
     });

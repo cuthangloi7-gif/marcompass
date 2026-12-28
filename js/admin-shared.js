@@ -67,7 +67,7 @@ export function errorState(message, onRetryId = "") {
   return stateBlock({
     icon: "⚠️",
     title: "Không tải được dữ liệu",
-    desc: message || "Đã xảy ra lỗi khi truy vấn mock API.",
+    desc: message || "Đã xảy ra lỗi khi truy vấn API giả lập.",
     tone: "danger",
     actions: onRetryId
       ? `<button type="button" class="mc-btn mc-btn-outline mc-btn-sm" id="${onRetryId}">Thử lại</button>`
@@ -80,7 +80,7 @@ export function errorState(message, onRetryId = "") {
 const ADMIN_NAV = [
   { id: "admin-dashboard", label: "Giám sát hệ thống", href: pageUrl("admin-dashboard.html") },
   { id: "admin-user", label: "Quản lý người dùng", href: pageUrl("admin-user.html") },
-  { id: "admin-config", label: "Kho case study & cấu hình", href: pageUrl("admin-config.html") }
+  { id: "admin-config", label: "Kho tình huống & cấu hình", href: pageUrl("admin-config.html") }
 ];
 
 export function adminSubnav(activeId) {

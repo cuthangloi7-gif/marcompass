@@ -45,7 +45,7 @@ function renderCard(profile) {
     <dl class="mc-dl">${rows
       .map(([label, value]) => `<div class="mc-dl-row"><dt>${label}</dt><dd>${value}</dd></div>`)
       .join("")}</dl>
-    <p class="mc-mini-note">Hồ sơ đọc từ kho <code>users</code> qua mock API, sửa xong là các bảng khác đổi theo.</p>`;
+    <p class="mc-mini-note">Hồ sơ đọc từ kho <code>users</code> qua API giả lập, sửa xong là các bảng khác đổi theo.</p>`;
 }
 
 function fillForm(profile) {
@@ -53,7 +53,7 @@ function fillForm(profile) {
   document.getElementById("pfEmail").value = profile.email || "";
   document.getElementById("pfCode").value = profile.studentCode || "";
   document.getElementById("pfClass").value = profile.className || "";
-  document.getElementById("pfDept").value = profile.department || "Khoa Marketing";
+  document.getElementById("pfDept").value = profile.department || "Khoa Tiếp thị";
   document.getElementById("pfTaught").value = profile.teaches || "";
   const isStudent = profile.role === "student";
   studentFields.hidden = !isStudent;
@@ -82,8 +82,8 @@ async function renderActivity() {
     activityHost.innerHTML = stateBlock({
       icon: "🌱",
       title: "Chưa có hoạt động nào",
-      desc: "Tạo chiến dịch đầu tiên ở Studio 4P hoặc nộp một bài tập để danh sách này có dữ liệu.",
-      actions: `<a class="mc-btn mc-btn-primary mc-btn-sm" href="${pageUrl("student-campaign-sim.html")}">Đến Studio 4P</a>`,
+      desc: "Tạo chiến dịch đầu tiên ở Xưởng 4P hoặc nộp một bài tập để danh sách này có dữ liệu.",
+      actions: `<a class="mc-btn mc-btn-primary mc-btn-sm" href="${pageUrl("student-campaign-sim.html")}">Đến Xưởng 4P</a>`,
       tone: "info"
     });
     return;

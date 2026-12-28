@@ -41,7 +41,7 @@ function renderError() {
   content.innerHTML = `<div class="mc-state">
     <div class="mc-state-icon" aria-hidden="true">📡</div>
     <h3>Chưa tải được dữ liệu học tập</h3>
-    <p>Không thể đọc dữ liệu Dashboard lúc này. Hãy thử lại sau ít giây.</p>
+    <p>Không thể đọc dữ liệu Bảng điều khiển lúc này. Hãy thử lại sau ít giây.</p>
     <div class="mc-state-actions"><button type="button" class="mc-btn mc-btn-primary" data-retry>Thử lại</button></div>
   </div>`;
   const btn = content.querySelector("[data-retry]");
@@ -98,7 +98,7 @@ function renderDashboard({ topics, exercises, submissions, campaigns, mixes, cou
       note: myCampaigns.length
         ? draftCount
           ? `${draftCount} bản nháp đang xây dựng`
-          : "Mở Studio 4P để tiếp tục"
+          : "Mở Xưởng 4P để tiếp tục"
         : "Chưa có chiến dịch nào"
     }
   ];
@@ -210,7 +210,7 @@ function renderDashboard({ topics, exercises, submissions, campaigns, mixes, cou
       <span aria-hidden="true">🎯</span>
       <div>${weakest.length > 1 ? "Các nhánh yếu nhất hiện tại là" : "Nhánh yếu nhất hiện tại là"} <b>${names} (${lead.pct}%)</b>.
         <a href="${pageUrl("student-exercise.html")}?id=${weakestSub.exerciseId}">Xem lại bài đã chấm</a>
-        và thử viết lại ${weakest.length > 1 ? "các nhánh này" : "nhánh này"} trong <a href="${pageUrl("student-campaign-sim.html")}">Studio 4P</a>.
+        và thử viết lại ${weakest.length > 1 ? "các nhánh này" : "nhánh này"} trong <a href="${pageUrl("student-campaign-sim.html")}">Xưởng 4P</a>.
       </div>
     </div>`;
   }
@@ -282,9 +282,9 @@ function renderDashboard({ topics, exercises, submissions, campaigns, mixes, cou
           <div class="mc-panel-head">
             <div>
               <h2 class="mc-panel-title" id="panelCampaigns">Chiến dịch của tôi</h2>
-              <p class="mc-panel-sub">Các chiến dịch bạn tự tạo trong Studio 4P.</p>
+              <p class="mc-panel-sub">Các chiến dịch bạn tự tạo trong Xưởng 4P.</p>
             </div>
-            <a class="mc-link-more" href="${pageUrl("student-campaign-sim.html")}">Studio 4P →</a>
+            <a class="mc-link-more" href="${pageUrl("student-campaign-sim.html")}">Xưởng 4P →</a>
           </div>
           ${myCampaignsHtml}
         </section>

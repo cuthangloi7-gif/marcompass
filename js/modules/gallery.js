@@ -138,7 +138,7 @@ function renderGrid() {
   if (!filtered.length) {
     grid.innerHTML = `<div class="mc-state" style="grid-column: 1 / -1;">
       <div class="mc-state-icon" aria-hidden="true">🔍</div>
-      <h3>Không tìm thấy case study phù hợp</h3>
+      <h3>Không tìm thấy tình huống phù hợp</h3>
       <p>Thử chọn ngành hàng khác hoặc xoá từ khoá tìm kiếm để xem toàn bộ bộ thư viện.</p>
       <div class="mc-state-actions">
         <button type="button" class="mc-btn mc-btn-primary" data-clear-filters>Xoá bộ lọc</button>
@@ -200,11 +200,11 @@ grid.addEventListener("click", (event) => {
 
 function renderFatalError() {
   chipsHost.innerHTML = "";
-  infoHost.textContent = "Không tải được dữ liệu case study.";
+  infoHost.textContent = "Không tải được dữ liệu tình huống.";
   grid.innerHTML = `<div class="mc-state" style="grid-column: 1 / -1;">
     <div class="mc-state-icon" aria-hidden="true">📡</div>
     <h3>Chưa tải được dữ liệu</h3>
-    <p>Không thể đọc danh sách case study lúc này. Hãy thử lại sau ít giây.</p>
+    <p>Không thể đọc danh sách tình huống lúc này. Hãy thử lại sau ít giây.</p>
     <div class="mc-state-actions"><button type="button" class="mc-btn mc-btn-primary" data-retry>Thử lại</button></div>
   </div>`;
   const btn = grid.querySelector("[data-retry]");

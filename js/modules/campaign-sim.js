@@ -7,12 +7,12 @@ const user = initLayout({ active: "sim", requireAuth: true });
 const MIN_BRANCH = 20;
 const STEP_KEYS = [...P_KEYS, "summary"];
 const INDUSTRY_META = {
-  "F&B": { icon: "🍽️", color: "amber" },
+  "Ẩm thực": { icon: "🍽️", color: "amber" },
   "Thể thao": { icon: "👟", color: "indigo" },
-  "EdTech": { icon: "💻", color: "violet" },
+  "Công nghệ giáo dục": { icon: "💻", color: "violet" },
   "Giáo dục": { icon: "📒", color: "sky" },
   "Làm đẹp": { icon: "✨", color: "rose" },
-  "FMCG": { icon: "🛒", color: "emerald" },
+  "Hàng tiêu dùng nhanh": { icon: "🛒", color: "emerald" },
   "Khác": { icon: "🚀", color: "orange" }
 };
 
@@ -159,7 +159,7 @@ function cardMarkup(c) {
     <div class="mc-mine-actions">
       <button type="button" class="mc-btn mc-btn-primary mc-btn-sm" data-select="${c.id}" aria-pressed="${selected}">${selected ? "Đang mở" : "Mở chiến dịch"}</button>
       <button type="button" class="mc-btn mc-btn-outline mc-btn-sm" data-edit="${c.id}">Sửa thông tin</button>
-      <a class="mc-btn mc-btn-soft mc-btn-sm" href="${pageUrl("student-journey.html")}?campaign=${c.id}">Journey →</a>
+      <a class="mc-btn mc-btn-soft mc-btn-sm" href="${pageUrl("student-journey.html")}?campaign=${c.id}">Hành trình →</a>
     </div>
   </article>`;
 }
@@ -263,7 +263,7 @@ function guideMarkup(c, seg) {
   if (state.step === "summary") {
     return `<h3>💡 Trước khi hoàn thành</h3>
       <ul class="mc-guide-list">
-        <li>Đọc lại từng nhánh: nêu rõ quyết định marketing và lý do phù hợp với phân khúc.</li>
+        <li>Đọc lại từng nhánh: nêu rõ quyết định tiếp thị và lý do phù hợp với phân khúc.</li>
         <li>Nhánh nào chưa đủ ${MIN_BRANCH} ký tự sẽ bị đánh dấu ○ — nhấn “Sửa” để bổ sung.</li>
         <li>Bấm “Hoàn thành chiến dịch” để chuyển trạng thái sang Đang chạy; bạn vẫn sửa được sau đó.</li>
       </ul>
@@ -306,7 +306,7 @@ function workspaceMarkup() {
       <div class="d-flex gap-2 flex-wrap align-items-center">
         <span class="badge badge-subtle theme-${st.theme}">${st.label}</span>
         <button type="button" class="mc-btn mc-btn-outline mc-btn-sm" data-edit="${c.id}">Sửa thông tin</button>
-        <a class="mc-btn mc-btn-soft mc-btn-sm" href="${pageUrl("student-journey.html")}?campaign=${c.id}">Xem Journey →</a>
+        <a class="mc-btn mc-btn-soft mc-btn-sm" href="${pageUrl("student-journey.html")}?campaign=${c.id}">Xem Hành trình →</a>
       </div>
     </div>
     <div class="mc-stepper" role="group" aria-label="Các bước xây dựng chiến lược 4P">${stepsHtml}</div>
@@ -783,7 +783,7 @@ form.addEventListener("submit", async (event) => {
 function renderFatalError() {
   content.innerHTML = `<div class="mc-state">
     <div class="mc-state-icon" aria-hidden="true">📡</div>
-    <h3>Chưa tải được dữ liệu Studio 4P</h3>
+    <h3>Chưa tải được dữ liệu Xưởng 4P</h3>
     <p>Không thể đọc dữ liệu chiến dịch lúc này. Hãy thử lại sau ít giây.</p>
     <div class="mc-state-actions"><button type="button" class="mc-btn mc-btn-primary" data-retry>Thử lại</button></div>
   </div>`;
